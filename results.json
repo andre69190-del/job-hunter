@@ -1,28 +1,29 @@
 {
- "updated": "2026-11-12T19:19",
+ "updated": "2026-11-16T23:05",
  "default_person": "oliver",
  "people": {
   "oliver": {
    "label": "🔭 Oliver",
    "goal": "Ziel: in ~1 Jahr Zulassung Uni Norwegen · danach (Master bevorzugt Norwegen) Arbeit in Norwegen",
    "phase": "Phase 1 – neben dem Studium (Werkstudent / HiWi / Remote bevorzugt) + Nebenjob zum Geldverdienen",
-   "summary": "Neu in diesem Lauf (6 Einträge). Fachlich der stärkste Treffer ist die studentische Hilfskraft am HeiGIT in Heidelberg für die Weiterentwicklung der SketchMapTools: Python, Git, Softwaretests, dazu Docker und Flask als Plus, mit ausdrücklich flexibler Zeiteinteilung – dazu passend die zweite HeiGIT-Stelle für QGIS-Plugins mit Python, Qt und pyQGIS und klar genannten 8 bis 10 Stunden pro Woche. Beide Ausschreibungen nennen weder Datum noch Frist noch Stundensatz, deshalb stehen sie bewusst nur als 'initiative' und du solltest vor der Bewerbung nachfragen, ob sie noch offen sind. Beim Geldverdienen neu: die Ferrero-Regalbetreuung von TMS in Schwetzingen mit genau zwei festen Arbeitstagen (Montag und Donnerstag, Minijob, Anzeige von heute), ein Minijob im Fluidmanagement in Graben-Neudorf mit 4 bis 5 Stunden an einem Vormittag pro Woche, die Tchibo-Regalbetreuung in Hockenheim (deutlicher Abzug, weil mehrere Märkte eher drei Tage bedeuten) und als zweite Zustell-Quelle neben azp die Bezirksbewerbung von prospektverteiler.de für Wiesloch. Keiner dieser vier nennt einen Stundenlohn, deshalb stehen sie als 'source' und nicht als 'verified' – den Betrag musst du im Erstkontakt selbst abfragen; der Mindestlohn liegt 2026 bei 13,90 €/h. Tot gegangen sind seit dem letzten Lauf drei Stellen: das Performance-Analysis-Praktikum bei Arm Norway (404), die SAP-Werkstudentenstelle AI Engineering & Data Science in Walldorf (404) und der Werkstudent AI Research Engineer bei Mercedes-Benz Tech Innovation (410). Sie bleiben als 'dead' stehen, damit du siehst, dass sie weg sind. Am Norwegen-Weg drängt als nächstes der 29.11.2026 (Sopra Steria Sommerjobb Teknologi 2027), aber genau diese Stelle ist für dich zu: drei frisch geprüfte norwegische Sommerjobs 2027 sind in diesem Lauf an der Sprache gescheitert – Sopra Steria Oslo (Frist 29.11.2026), Hitachi Energy Oslo/Drammen (Frist 28.11.2026) und DigdirCamp in Sogndal (Frist 07.12.2026) verlangen alle fließendes Norwegisch, Sopra Steria zusätzlich das vierte Masterjahr. Die für dich nächste echte Frist bleibt damit der 06.12.2026 für Norsk helsenett in Trondheim. Das unterstreicht, wie viel dir die Norwegischkurse in deiner Liste bringen. Nicht bestätigen konnte ich in diesem Lauf zwei Dinge: die Jobsuche der Bundesagentur lieferte mit Minijob-Filter rund um Walldorf trotz mehrerer Anläufe null Treffer (die Trefferliste lädt per JavaScript nach und blockt die automatisierte Abfrage), und die Gassi-Gesuche auf tierio.de sind inzwischen nur noch nach Registrierung sichtbar – die Ortsseiten enthalten nur noch Ratgebertext, ein früher gefundenes Einzelgesuch liefert HTTP 410. Bei Rover habe ich Karlsruhe aus dem Einsatzgebiet gestrichen, das ist für einen Nebenjob zu weit. Aktive Einträge je Bereich: Norwegen 73, Region Werkstudent und Praktikum 52, Region HiWi und Thesis 44, Remote 26, Brücken nach Norwegen 26, Nebenjobs 46.",
+   "summary": "Neu in diesem Lauf: sieben Einträge, dazu 311 geprüfte Links. Der fachlich stärkste Treffer ist das Summer Internship 2027 bei Yinson Production in Oslo – Python-Datenpipelines, SQL und LLM-APIs, ausdrücklich „Arbeidsspråk: Engelsk\" und ausdrücklich auch für Bachelor-Studierende im 3./4. Jahr, Bewerbung laufend und damit sofort fällig. In der Region neu: Siemens Karlsruhe sucht ab heute einen Werkstudenten für AI Automation (Computer Vision, Python/C++, „max. 20 Std./Woche\" als Obergrenze, also auf zwei Tage herunterverhandelbar). Beim Geldverdienen in Walldorf und direkter Nähe sind fünf neue Nebenjobs dazugekommen: Warenverräumung bei SIG Sales in Walldorf selbst (13,90 €/h, flexible Zeiten, Stundenzahl nicht genannt), zwei azp-Zustellbezirke in St. Leon-Rot und Reilingen (Wochenende, ein Einsatztag, Minijob auf 603- bzw. 520-€-Basis, Lohn nicht genannt), ein REWE-Minijob Warenverräumung in Heidelberg-Wieblingen (Stunden nicht genannt) und dm Meckesheim mit 6 Std./Woche an zwei Frühschichten von 6 bis 9 Uhr. Als nächstes drängt die Frist bei Yara International am 19.11.2026, danach Kongsberg Discovery und der Prototype Fund am 30.11. und Norsk helsenett am 06.12. Nicht bestätigen konnte ich: die früher hier genannten konkreten Gassi-Gesuche bei Tierio (die Seiten zeigen öffentlich nur Ratgebertexte, Gesuche erst nach Registrierung – bei Pawshake liegt das Preisniveau in Walldorf bei 10–20 € pro Einsatz), den GSoC-Zeitplan für 2027 (die offizielle Seite führt weiterhin nur 2026) und stellenwerk Heidelberg, das keine eigene Jobbörse mehr betreibt und nur noch auf Mannheim und Mainz verweist. Tot gegangen sind drei Minijobs (Teamwork Instore Heidelberg, TMS Malsch, dm Sandhausen – alle HTTP 410); vier abgelaufene Fristen (Golar LNG, Kabal, IFE Halden, Laerdal Medical) habe ich aus dem Frist-Feld entfernt und im Text vermerkt. Von den sechs IT-Sommerjobs für 2027, die aktuell auf finn.no stehen, nennt nur Yinson Englisch als Arbeitssprache – die anderen fünf sind norwegischsprachig ausgeschrieben und deshalb nicht aufgenommen. Aktiver Bestand: 74 Norwegen, 49 Werkstudent/Praktikum in der Region, 42 HiWi/Thesis in der Region, 33 Remote, 26 Brücken nach Norwegen, 49 Nebenjobs, dazu 8 europäische Sommerprogramme. Astronomie gezielt nachgeprüft (auf Nachfrage): Der Bestand hat hier 61 aktive Einträge, neu dazu kommen drei. Wichtigster Punkt ist aber ein Termin: Das MPIA-Sommerpraktikum in Heidelberg hat alle Plätze für 2026 vergeben, der Aufruf für 2027 erscheint im Dezember 2026 mit Bewerbungsschluss im Januar – Bachelor ausdrücklich zugelassen, rund 1.000 € netto im Monat, komplett auf Englisch, aber mit Empfehlungsschreiben, das Vorlauf braucht. Neu aufgenommen: das astronomische Praktikum der Landessternwarte Königstuhl mit konkretem Block 15. bis 26. Februar 2027 (Anmeldung offen, Bachelor zugelassen, unbezahlte Lehrveranstaltung), die Tutor-Anmeldung des ZAH für Astronomie-Übungsgruppen (u. a. Simulationsmethoden und GPU-Computing, Bachelor zugelassen) und das Jobregister der Astronomischen Gesellschaft als Dauerquelle. Nichts gefunden bei: Stellenseite der Landessternwarte („Z.Zt. wird keine Stelle angeboten\"), Stellenseite des UiO-Instituts für teoretisk astrofysikk („For tiden ingen ledige stillinger\", auch keine Sommerjobs), NTNU-Physik (verweist nur auf Jobbnorge) und ESO Summer Research, wo weiterhin nur die Ausgabe 2026 steht. Ausdrücklich nicht aufgenommen: das Sommerpraktikum des Hauses der Astronomie – es ist nur für Schülerinnen und Schüler vor dem Studienbeginn, Studierende sind laut Seite ausgeschlossen.",
    "skill_gap": [
     "Python",
     "Linux",
     "Git",
-    "C++",
     "Machine Learning",
+    "C++",
     "NumPy",
-    "Astropy",
+    "Docker",
     "Datenanalyse"
    ],
    "portfolio_tips": [
-    "Diese Woche zählt: Kabal AS schließt am 12.11.2026 (Summer Interns 2027, Software im Dreierteam, Bachelor ausdrücklich zugelassen), IFE Halden und Laerdal Medical am 15.11.2026, Yara am 19.11.2026. Alle vier brauchen nur CV plus kurzes englisches Motivationsschreiben – arbeite sie in dieser Reihenfolge ab, bevor du an längeren Anträgen weiterschreibst.",
-    "Der wichtigste neue Eintrag ist kein Job, sondern das Austauschsemester an der UiT Tromsø. Schreib noch diese Woche das International Office deiner Uni an und frag zwei Dinge: Gibt es einen Partnervertrag mit der UiT (oder UiO, NTNU, UiB), und wann ist die interne Frist für Herbst 2027? Die UiT-Nominierung läuft vom 15. März bis 15. April, deine Uni braucht den Vorlauf. Ein Semester in Tromsø ist für Zulassung und Masterbetreuung mehr wert als jeder einzelne Werkstudentenjob.",
-    "Norsk helsenett bis 06.12.2026: Bevor du schreibst, schick eine kurze englische Mail an die in der Anzeige genannte Kontaktperson und frag, ob Bewerbungen auf Englisch möglich sind. Antwortet sie positiv, hast du einen Vollzeit-Sommerjob in Trondheim mit Linux, Containern und Automatisierung – und den kannst du über Erasmus+ als gefördertes Auslandspraktikum laufen lassen, was dir Geld und einen Pluspunkt im Master-Antrag bringt.",
-    "Fürs Geldverdienen in der Vorlesungszeit ist IKEA Walldorf gerade die beste Kombination aus Weg und Flexibilität: 5 Minuten mit dem Auto, Stundenmodell wählst du selbst. Trag in der Bewerbung 12 Stunden an zwei festen Tagen ein und frag nach dem Tarif-Stundenlohn. Parallel läuft der IKEA-Ferienjob Logistik vom 22.12.2026 bis 09.01.2027 in Vollzeit – zwei Wochen Weihnachtspause voll arbeiten bringt dir mehr als drei Monate Minijob.",
-    "Bei Tierio stehen jetzt konkrete Gesuche in Laufnähe: Ruth in Sandhausen sucht regelmäßig jemanden für Hund Emma, die Zeiten sind frei absprechbar. Melde dich dort zuerst und nenne selbst 14–15 €/h – das ist das Niveau, das in Neckargemünd gezahlt wird. Denk daran, dass Gassigehen bei Privatleuten selbstständige Tätigkeit ist, kein Minijob."
+    "Diese Woche zuerst: Yara International schließt am 19.11.2026 – CV plus kurzes englisches Motivationsschreiben, mehr braucht es nicht. Danach Kongsberg Discovery (Resilient Navigation) und der Prototype Fund bis 30.11., dann Norsk helsenett bis 06.12. Schreib die vier in dieser Reihenfolge ab, bevor du an längeren Anträgen weiterarbeitest.",
+    "Astronomie-Termin, der jetzt Vorbereitung braucht: Das MPIA-Sommerpraktikum am Königstuhl schreibt im Dezember 2026 neu aus, Bewerbungsschluss im Januar 2027. Verlangt werden CV, ein einseitiges Research Statement, Transcript und ein separat eingereichtes Empfehlungsschreiben. Frag diese Woche eine Dozentin oder einen Dozenten nach dem Empfehlungsschreiben und schreib das Research Statement über die Weihnachtstage – im Januar ist es dafür zu spät. 1.000 € netto im Monat, Englisch, 30 Autominuten von Walldorf, kein Umzug nötig.",
+    "Parallel die billigste Astro-Praxis, die du kriegen kannst: Die Landessternwarte nimmt Anmeldungen für ihr Beobachtungspraktikum vom 15. bis 26. Februar 2027 an, mitten in den Semesterferien. Schreib webmaster@lsw.uni-heidelberg.de an und frag, ob du als externer Bachelor-Student teilnehmen darfst – eigene Beobachtungen am Teleskop plus Datenreduktion sind in einer norwegischen Master-Bewerbung mehr wert als eine weitere Vorlesung.",
+    "Yinson Production in Oslo ist neu und hat keine Frist, sondern läuft nach dem Prinzip „wer zuerst kommt\": Python, SQL, LLM-APIs, Englisch als Arbeitssprache, Bachelor im 3./4. Jahr ausdrücklich zugelassen. Schick CV und Anschreiben direkt an Khagan Azizov und frag im gleichen Mail, ob das Praktikum über Erasmus+ gefördert werden kann – das bringt Geld und einen Pluspunkt für den Master-Antrag.",
+    "Der wichtigste Hebel bleibt das Austauschsemester: Schreib das International Office deiner Uni an und frag nach Partnerverträgen mit UiO, NTNU, UiB und UiT und nach der internen Frist für Herbst 2027. Die UiT-Nominierung läuft vom 15. März bis 15. April, deine Uni braucht Vorlauf. Ein Semester in Norwegen ist für Zulassung und Masterbetreuung mehr wert als jeder einzelne Werkstudentenjob.",
+    "Fürs Geldverdienen in der Vorlesungszeit ist die Kombination aus kurzem Weg und ganzen Schichten am besten: SIG Sales räumt in Walldorf selbst ein (13,90 €/h) und die azp-Bezirke St. Leon-Rot und Reilingen laufen am Wochenende an einem Tag. Frag bei azp, ob du beide Bezirke an einem Samstag übernehmen kannst – zwei Bezirke pro Fahrt bringen deutlich mehr als zwei einzelne Einsätze. Parallel läuft der IKEA-Ferienjob Logistik in Walldorf über die Weihnachtspause in Vollzeit."
    ]
   },
   "leonard": {
@@ -86,23 +87,24 @@
   }
  },
  "phase": "Phase 1 – neben dem Studium (Werkstudent / HiWi / Remote bevorzugt) + Nebenjob zum Geldverdienen",
- "summary": "Neu in diesem Lauf (6 Einträge). Fachlich der stärkste Treffer ist die studentische Hilfskraft am HeiGIT in Heidelberg für die Weiterentwicklung der SketchMapTools: Python, Git, Softwaretests, dazu Docker und Flask als Plus, mit ausdrücklich flexibler Zeiteinteilung – dazu passend die zweite HeiGIT-Stelle für QGIS-Plugins mit Python, Qt und pyQGIS und klar genannten 8 bis 10 Stunden pro Woche. Beide Ausschreibungen nennen weder Datum noch Frist noch Stundensatz, deshalb stehen sie bewusst nur als 'initiative' und du solltest vor der Bewerbung nachfragen, ob sie noch offen sind. Beim Geldverdienen neu: die Ferrero-Regalbetreuung von TMS in Schwetzingen mit genau zwei festen Arbeitstagen (Montag und Donnerstag, Minijob, Anzeige von heute), ein Minijob im Fluidmanagement in Graben-Neudorf mit 4 bis 5 Stunden an einem Vormittag pro Woche, die Tchibo-Regalbetreuung in Hockenheim (deutlicher Abzug, weil mehrere Märkte eher drei Tage bedeuten) und als zweite Zustell-Quelle neben azp die Bezirksbewerbung von prospektverteiler.de für Wiesloch. Keiner dieser vier nennt einen Stundenlohn, deshalb stehen sie als 'source' und nicht als 'verified' – den Betrag musst du im Erstkontakt selbst abfragen; der Mindestlohn liegt 2026 bei 13,90 €/h. Tot gegangen sind seit dem letzten Lauf drei Stellen: das Performance-Analysis-Praktikum bei Arm Norway (404), die SAP-Werkstudentenstelle AI Engineering & Data Science in Walldorf (404) und der Werkstudent AI Research Engineer bei Mercedes-Benz Tech Innovation (410). Sie bleiben als 'dead' stehen, damit du siehst, dass sie weg sind. Am Norwegen-Weg drängt als nächstes der 29.11.2026 (Sopra Steria Sommerjobb Teknologi 2027), aber genau diese Stelle ist für dich zu: drei frisch geprüfte norwegische Sommerjobs 2027 sind in diesem Lauf an der Sprache gescheitert – Sopra Steria Oslo (Frist 29.11.2026), Hitachi Energy Oslo/Drammen (Frist 28.11.2026) und DigdirCamp in Sogndal (Frist 07.12.2026) verlangen alle fließendes Norwegisch, Sopra Steria zusätzlich das vierte Masterjahr. Die für dich nächste echte Frist bleibt damit der 06.12.2026 für Norsk helsenett in Trondheim. Das unterstreicht, wie viel dir die Norwegischkurse in deiner Liste bringen. Nicht bestätigen konnte ich in diesem Lauf zwei Dinge: die Jobsuche der Bundesagentur lieferte mit Minijob-Filter rund um Walldorf trotz mehrerer Anläufe null Treffer (die Trefferliste lädt per JavaScript nach und blockt die automatisierte Abfrage), und die Gassi-Gesuche auf tierio.de sind inzwischen nur noch nach Registrierung sichtbar – die Ortsseiten enthalten nur noch Ratgebertext, ein früher gefundenes Einzelgesuch liefert HTTP 410. Bei Rover habe ich Karlsruhe aus dem Einsatzgebiet gestrichen, das ist für einen Nebenjob zu weit. Aktive Einträge je Bereich: Norwegen 73, Region Werkstudent und Praktikum 52, Region HiWi und Thesis 44, Remote 26, Brücken nach Norwegen 26, Nebenjobs 46.",
+ "summary": "Neu in diesem Lauf: sieben Einträge, dazu 311 geprüfte Links. Der fachlich stärkste Treffer ist das Summer Internship 2027 bei Yinson Production in Oslo – Python-Datenpipelines, SQL und LLM-APIs, ausdrücklich „Arbeidsspråk: Engelsk\" und ausdrücklich auch für Bachelor-Studierende im 3./4. Jahr, Bewerbung laufend und damit sofort fällig. In der Region neu: Siemens Karlsruhe sucht ab heute einen Werkstudenten für AI Automation (Computer Vision, Python/C++, „max. 20 Std./Woche\" als Obergrenze, also auf zwei Tage herunterverhandelbar). Beim Geldverdienen in Walldorf und direkter Nähe sind fünf neue Nebenjobs dazugekommen: Warenverräumung bei SIG Sales in Walldorf selbst (13,90 €/h, flexible Zeiten, Stundenzahl nicht genannt), zwei azp-Zustellbezirke in St. Leon-Rot und Reilingen (Wochenende, ein Einsatztag, Minijob auf 603- bzw. 520-€-Basis, Lohn nicht genannt), ein REWE-Minijob Warenverräumung in Heidelberg-Wieblingen (Stunden nicht genannt) und dm Meckesheim mit 6 Std./Woche an zwei Frühschichten von 6 bis 9 Uhr. Als nächstes drängt die Frist bei Yara International am 19.11.2026, danach Kongsberg Discovery und der Prototype Fund am 30.11. und Norsk helsenett am 06.12. Nicht bestätigen konnte ich: die früher hier genannten konkreten Gassi-Gesuche bei Tierio (die Seiten zeigen öffentlich nur Ratgebertexte, Gesuche erst nach Registrierung – bei Pawshake liegt das Preisniveau in Walldorf bei 10–20 € pro Einsatz), den GSoC-Zeitplan für 2027 (die offizielle Seite führt weiterhin nur 2026) und stellenwerk Heidelberg, das keine eigene Jobbörse mehr betreibt und nur noch auf Mannheim und Mainz verweist. Tot gegangen sind drei Minijobs (Teamwork Instore Heidelberg, TMS Malsch, dm Sandhausen – alle HTTP 410); vier abgelaufene Fristen (Golar LNG, Kabal, IFE Halden, Laerdal Medical) habe ich aus dem Frist-Feld entfernt und im Text vermerkt. Von den sechs IT-Sommerjobs für 2027, die aktuell auf finn.no stehen, nennt nur Yinson Englisch als Arbeitssprache – die anderen fünf sind norwegischsprachig ausgeschrieben und deshalb nicht aufgenommen. Aktiver Bestand: 74 Norwegen, 49 Werkstudent/Praktikum in der Region, 42 HiWi/Thesis in der Region, 33 Remote, 26 Brücken nach Norwegen, 49 Nebenjobs, dazu 8 europäische Sommerprogramme. Astronomie gezielt nachgeprüft (auf Nachfrage): Der Bestand hat hier 61 aktive Einträge, neu dazu kommen drei. Wichtigster Punkt ist aber ein Termin: Das MPIA-Sommerpraktikum in Heidelberg hat alle Plätze für 2026 vergeben, der Aufruf für 2027 erscheint im Dezember 2026 mit Bewerbungsschluss im Januar – Bachelor ausdrücklich zugelassen, rund 1.000 € netto im Monat, komplett auf Englisch, aber mit Empfehlungsschreiben, das Vorlauf braucht. Neu aufgenommen: das astronomische Praktikum der Landessternwarte Königstuhl mit konkretem Block 15. bis 26. Februar 2027 (Anmeldung offen, Bachelor zugelassen, unbezahlte Lehrveranstaltung), die Tutor-Anmeldung des ZAH für Astronomie-Übungsgruppen (u. a. Simulationsmethoden und GPU-Computing, Bachelor zugelassen) und das Jobregister der Astronomischen Gesellschaft als Dauerquelle. Nichts gefunden bei: Stellenseite der Landessternwarte („Z.Zt. wird keine Stelle angeboten\"), Stellenseite des UiO-Instituts für teoretisk astrofysikk („For tiden ingen ledige stillinger\", auch keine Sommerjobs), NTNU-Physik (verweist nur auf Jobbnorge) und ESO Summer Research, wo weiterhin nur die Ausgabe 2026 steht. Ausdrücklich nicht aufgenommen: das Sommerpraktikum des Hauses der Astronomie – es ist nur für Schülerinnen und Schüler vor dem Studienbeginn, Studierende sind laut Seite ausgeschlossen.",
  "skill_gap": [
   "Python",
   "Linux",
   "Git",
-  "C++",
   "Machine Learning",
+  "C++",
   "NumPy",
-  "Astropy",
+  "Docker",
   "Datenanalyse"
  ],
  "portfolio_tips": [
-  "Diese Woche zählt: Kabal AS schließt am 12.11.2026 (Summer Interns 2027, Software im Dreierteam, Bachelor ausdrücklich zugelassen), IFE Halden und Laerdal Medical am 15.11.2026, Yara am 19.11.2026. Alle vier brauchen nur CV plus kurzes englisches Motivationsschreiben – arbeite sie in dieser Reihenfolge ab, bevor du an längeren Anträgen weiterschreibst.",
-  "Der wichtigste neue Eintrag ist kein Job, sondern das Austauschsemester an der UiT Tromsø. Schreib noch diese Woche das International Office deiner Uni an und frag zwei Dinge: Gibt es einen Partnervertrag mit der UiT (oder UiO, NTNU, UiB), und wann ist die interne Frist für Herbst 2027? Die UiT-Nominierung läuft vom 15. März bis 15. April, deine Uni braucht den Vorlauf. Ein Semester in Tromsø ist für Zulassung und Masterbetreuung mehr wert als jeder einzelne Werkstudentenjob.",
-  "Norsk helsenett bis 06.12.2026: Bevor du schreibst, schick eine kurze englische Mail an die in der Anzeige genannte Kontaktperson und frag, ob Bewerbungen auf Englisch möglich sind. Antwortet sie positiv, hast du einen Vollzeit-Sommerjob in Trondheim mit Linux, Containern und Automatisierung – und den kannst du über Erasmus+ als gefördertes Auslandspraktikum laufen lassen, was dir Geld und einen Pluspunkt im Master-Antrag bringt.",
-  "Fürs Geldverdienen in der Vorlesungszeit ist IKEA Walldorf gerade die beste Kombination aus Weg und Flexibilität: 5 Minuten mit dem Auto, Stundenmodell wählst du selbst. Trag in der Bewerbung 12 Stunden an zwei festen Tagen ein und frag nach dem Tarif-Stundenlohn. Parallel läuft der IKEA-Ferienjob Logistik vom 22.12.2026 bis 09.01.2027 in Vollzeit – zwei Wochen Weihnachtspause voll arbeiten bringt dir mehr als drei Monate Minijob.",
-  "Bei Tierio stehen jetzt konkrete Gesuche in Laufnähe: Ruth in Sandhausen sucht regelmäßig jemanden für Hund Emma, die Zeiten sind frei absprechbar. Melde dich dort zuerst und nenne selbst 14–15 €/h – das ist das Niveau, das in Neckargemünd gezahlt wird. Denk daran, dass Gassigehen bei Privatleuten selbstständige Tätigkeit ist, kein Minijob."
+  "Diese Woche zuerst: Yara International schließt am 19.11.2026 – CV plus kurzes englisches Motivationsschreiben, mehr braucht es nicht. Danach Kongsberg Discovery (Resilient Navigation) und der Prototype Fund bis 30.11., dann Norsk helsenett bis 06.12. Schreib die vier in dieser Reihenfolge ab, bevor du an längeren Anträgen weiterarbeitest.",
+  "Astronomie-Termin, der jetzt Vorbereitung braucht: Das MPIA-Sommerpraktikum am Königstuhl schreibt im Dezember 2026 neu aus, Bewerbungsschluss im Januar 2027. Verlangt werden CV, ein einseitiges Research Statement, Transcript und ein separat eingereichtes Empfehlungsschreiben. Frag diese Woche eine Dozentin oder einen Dozenten nach dem Empfehlungsschreiben und schreib das Research Statement über die Weihnachtstage – im Januar ist es dafür zu spät. 1.000 € netto im Monat, Englisch, 30 Autominuten von Walldorf, kein Umzug nötig.",
+  "Parallel die billigste Astro-Praxis, die du kriegen kannst: Die Landessternwarte nimmt Anmeldungen für ihr Beobachtungspraktikum vom 15. bis 26. Februar 2027 an, mitten in den Semesterferien. Schreib webmaster@lsw.uni-heidelberg.de an und frag, ob du als externer Bachelor-Student teilnehmen darfst – eigene Beobachtungen am Teleskop plus Datenreduktion sind in einer norwegischen Master-Bewerbung mehr wert als eine weitere Vorlesung.",
+  "Yinson Production in Oslo ist neu und hat keine Frist, sondern läuft nach dem Prinzip „wer zuerst kommt\": Python, SQL, LLM-APIs, Englisch als Arbeitssprache, Bachelor im 3./4. Jahr ausdrücklich zugelassen. Schick CV und Anschreiben direkt an Khagan Azizov und frag im gleichen Mail, ob das Praktikum über Erasmus+ gefördert werden kann – das bringt Geld und einen Pluspunkt für den Master-Antrag.",
+  "Der wichtigste Hebel bleibt das Austauschsemester: Schreib das International Office deiner Uni an und frag nach Partnerverträgen mit UiO, NTNU, UiB und UiT und nach der internen Frist für Herbst 2027. Die UiT-Nominierung läuft vom 15. März bis 15. April, deine Uni braucht Vorlauf. Ein Semester in Norwegen ist für Zulassung und Masterbetreuung mehr wert als jeder einzelne Werkstudentenjob.",
+  "Fürs Geldverdienen in der Vorlesungszeit ist die Kombination aus kurzem Weg und ganzen Schichten am besten: SIG Sales räumt in Walldorf selbst ein (13,90 €/h) und die azp-Bezirke St. Leon-Rot und Reilingen laufen am Wochenende an einem Tag. Frag bei azp, ob du beide Bezirke an einem Samstag übernehmen kannst – zwei Bezirke pro Fahrt bringen deutlich mehr als zwei einzelne Einsätze. Parallel läuft der IKEA-Ferienjob Logistik in Walldorf über die Weihnachtspause in Vollzeit."
  ],
  "jobs": [
   {
@@ -129,7 +131,7 @@
    "id": "972740c86a2e",
    "deadline": "2027-03-01",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Computational Science (Master), Studienrichtung CS: Astrophysics",
@@ -157,7 +159,7 @@
    "is_new": false,
    "id": "e6af8f5510a5",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Software Developer Intern – Summer Internship 2027",
@@ -183,7 +185,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "404",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "id": "9cd45a085425"
   },
   {
@@ -195,7 +197,7 @@
    "first_seen": "2026-10-01",
    "last_seen": "2026-11-05",
    "is_new": false,
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "location": "Stavanger, Bergen, Oslo, Trondheim u. a. (~1,5 Flugstunden ab FRA)",
    "region": "Norwegen",
    "category": "Karriere",
@@ -240,7 +242,7 @@
    "is_new": false,
    "id": "5d87a7c974aa",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "link_final": "https://www.mpia.de/studium-und-karriere/studenten-vor-der-promotion"
   },
   {
@@ -265,7 +267,7 @@
    "person": "oliver",
    "id": "65d1f07aa65c",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "first_seen": "2026-10-08",
    "is_new": false,
@@ -295,7 +297,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "79fa939fa099"
   },
   {
@@ -306,10 +308,10 @@
    "category": "Karriere",
    "type": "Praktikum",
    "status": "program",
-   "score": 70,
+   "score": 74,
    "tier": "must_apply",
-   "why": "Das MPIA-Summer-Internship ist für dich das naheliegendste Forschungspraktikum überhaupt: bezahlt, in Heidelberg, mit eigenem Projekt in einer Arbeitsgruppe und realistischer Chance auf Publikationsbeteiligung. Heute auf der Seite nachgelesen, wörtlich: „The next call for applications will be announced in December 2026 with applications due in January 2027.“ Die Runde ist also noch nicht offen, ein Tagesdatum nennt die Seite nicht, deshalb steht hier bewusst keine Frist im Feld. Ehrliche Einschränkung: Die Plätze sind stark umkämpft und die Bewerbung will ein Motivationsschreiben mit konkretem Forschungsinteresse. Konkreter nächster Schritt: Erinnerung auf Anfang Dezember setzen und bis dahin das Gaia-Analyse-Notebook fertig haben, das du als Arbeitsprobe verlinken kannst. Stunden/Tage: Die Anzeige nennt keinen Stundenumfang – kläre vor der Bewerbung, ob 10 bis 16 Stunden pro Woche an maximal zwei Tagen gehen (in den Semesterferien gerne mehr). Heute erneut geprüft: das Sommerpraktikumsprogramm 2026 ist vollständig besetzt, der Aufruf für 2027 erscheint erst im Frühjahr.",
-   "pay": "ca. 1.000 € netto/Monat plus Reisekosten",
+   "why": "Am 16.11.2026 nachgeprüft und das ist die wichtigste Nachricht dieses Astronomie-Durchgangs: Die Plätze für 2026 sind alle vergeben, der nächste Aufruf wird laut MPIA im Dezember 2026 veröffentlicht, Bewerbungsschluss im Januar 2027 (2026 war es der 15. Januar). Das Programm ist ausdrücklich für Bachelor- und Masterstudierende weltweit offen, läuft komplett auf Englisch, zahlt rund 1.000 € netto im Monat und du darfst bis zu fünf Projekte aus dem MPIA-Katalog nach Priorität wählen – für dich am Königstuhl, 30 Autominuten von Walldorf, also ohne Umzug. Stunden und Tage: Vollzeit über mehrere Wochen in den Semesterferien (2026: Mai/Juni-Start), damit kein Konflikt mit deinen 10–16 h an zwei Tagen in der Vorlesungszeit. Ehrliche Einschränkung: die Bewerbung ist aufwendig – CV (max. drei Seiten), einseitiges Research Statement, Transcript plus Formular in einer PDF, und dazu ein separat eingereichtes Empfehlungsschreiben; das braucht Vorlauf. Nächster Schritt: frag jetzt, nicht im Januar, eine Dozentin oder einen Dozenten nach dem Empfehlungsschreiben und schreib das Research Statement im Dezember, sobald der Aufruf steht.",
+   "pay": "ca. 1.000 € netto pro Monat plus Sozialleistungen, Reisekosten werden unterstützt, Hilfe bei der Unterkunft",
    "skills": [
     "Python",
     "NumPy",
@@ -324,7 +326,7 @@
    "last_seen": "2026-11-12",
    "id": "7fea75f621b6",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Bachelor-Projekte und HiWi-Stellen in der Gammaastronomie (CTAO, H.E.S.S., SWGO, HAWC)",
@@ -350,7 +352,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "f9f54626e72e"
   },
   {
@@ -372,7 +374,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "deabe4fdd302"
   },
   {
@@ -396,7 +398,7 @@
    "person": "oliver",
    "id": "7f0026e1c92c",
    "link_code": "200",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-05",
    "first_seen": "2026-10-08",
    "is_new": false
@@ -428,7 +430,7 @@
    "last_seen": "2026-11-05",
    "id": "f89ff738dd20",
    "link_code": "200",
-   "link_checked": "2026-11-09"
+   "link_checked": "2026-11-16"
   },
   {
    "id": "38f4b587294a",
@@ -439,7 +441,7 @@
    "first_seen": "2026-10-01",
    "last_seen": "2026-11-05",
    "is_new": false,
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "location": "Høvik bei Oslo (~1,5 Flugstunden ab FRA)",
    "region": "Norwegen",
    "category": "Karriere",
@@ -448,7 +450,7 @@
    "score": 66,
    "tier": "backup",
    "pay": "",
-   "link_code": "403",
+   "link_code": "200",
    "skills": [
     "Python",
     "Machine Learning",
@@ -483,7 +485,7 @@
    "is_new": false,
    "id": "7ba7771fd0a6",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "link_final": "https://www.mpia.de/studium-und-karriere/studenten-vor-der-promotion"
   },
   {
@@ -512,7 +514,7 @@
    "last_seen": "2026-11-12",
    "id": "946e5b6dcc23",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "UNIS Svalbard – Bachelorkurse in Arctic Geophysics (Frist 1. März für Herbst- und Sommerkurse)",
@@ -537,7 +539,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "91800fa186e8",
    "link_final": "https://www.unis.no/studies/how-to-apply/"
   },
@@ -565,7 +567,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "404",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "c6c8423329dd",
    "posted": "2026-09-14"
   },
@@ -592,7 +594,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "ad45c38400cf",
    "link_final": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/traineeships-abroad-for-students"
   },
@@ -622,7 +624,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "410",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "posted": "2026-09-23"
   },
   {
@@ -651,7 +653,7 @@
    "is_new": false,
    "id": "d5c5fd086305",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "DNB IT Summer Internship 2027",
@@ -677,7 +679,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "id": "ac0a10654dd1"
   },
   {
@@ -705,7 +707,7 @@
    "person": "oliver",
    "id": "a600240f5bad",
    "link_code": "403",
-   "link_checked": "2026-11-09"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Initiativbewerbung Astroinformatics-Gruppe (AIN)",
@@ -732,7 +734,7 @@
    "person": "oliver",
    "id": "00d89d4e34ef",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "International Master's Programmes, Bewerbung für EU/EWR-Bewerber",
@@ -759,7 +761,7 @@
    "last_seen": "2026-11-12",
    "id": "6d612a38d7bb",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Sommerjobb i SINTEF (~100 Stellen pro Jahr) + SINTEF-Stipendium",
@@ -787,7 +789,7 @@
    "person": "oliver",
    "id": "5b904ab6387c",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "SunPy: vier offene Good-First-Issues (u.a. #8445, #8416, #3800, #2784)",
@@ -815,7 +817,7 @@
    "person": "oliver",
    "id": "fa685872c5e2",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "GPU Modelling Intern – Summer Internship 2027",
@@ -840,7 +842,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "fde21f5f4ef4",
    "posted": "2026-09-14"
   },
@@ -867,7 +869,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "7ce498721d97"
   },
   {
@@ -890,7 +892,7 @@
    "why": "Du arbeitest in einem kleinen Team direkt mit dem QML-Lead von SAP an Quanten-Machine-Learning-Modellen und validierst die mathematischen Konzepte dahinter – also echte Forschungsarbeit statt Ticketbearbeitung, und genau an der Schnittstelle Physik/Informatik, die dich für einen Master in Norwegen qualifiziert. Die Anzeige nennt keine Stundenzahl, verlangt aber ausdrücklich nur ein bis zwei Präsenztage pro Woche in Walldorf (hybrid) – das passt perfekt zu 10–16 Std. an maximal 2 Tagen, und du hast praktisch keine Fahrzeit. Ehrliche Einschränkung: gesucht wird explizit ein Mathematik-Bachelor im letzten Jahr, exzellente Mathekenntnisse sind Pflicht, Programmieren nur „nice to have\" – du musst deine Numerik-/Physikmathematik also offensiv nach vorne stellen. Außerdem wird flüssiges Deutsch verlangt, und die Anzeige ist vom 23.09.2026, also schon einige Wochen alt. Nächster Schritt: zügig über den „Apply now\"-Button bewerben, mit Anschreiben, Immatrikulationsbescheinigung und aktuellem Transcript (die Anzeige fordert diese Unterlagen ausdrücklich) und einem kurzen Absatz zu deinen Python-/NumPy-Projekten.",
    "person": "oliver",
    "link_code": "403",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-05",
    "tier": "backup",
    "id": "0192382fd8f2",
@@ -924,7 +926,7 @@
    "person": "oliver",
    "id": "8260a0f6b385",
    "link_code": "403",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Initiativbewerbung Sommer- oder Masterprojekt Solarphysik (RoCS)",
@@ -953,7 +955,7 @@
    "person": "oliver",
    "id": "8a2601f61ed0",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Initiativbewerbung Gaia-Datenverarbeitung am ARI",
@@ -980,7 +982,7 @@
    "person": "oliver",
    "id": "3bd8e138f071",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Beiträge zum Astropy-Kernpaket",
@@ -1008,7 +1010,7 @@
    "is_new": false,
    "id": "236b9981976a",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Sommerstudent 2027",
@@ -1035,7 +1037,7 @@
    "is_new": false,
    "id": "e65b1fed5297",
    "link_code": "410",
-   "link_checked": "2026-11-09"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Studentische Hilfskraft für Reinforcement Learning mit Roboterarmen",
@@ -1063,7 +1065,7 @@
    "is_new": false,
    "id": "e02627e04f54",
    "link_code": "403",
-   "link_checked": "2026-11-09"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Initiativbewerbung HiWi oder Bachelorarbeit Astroteilchenphysik (KATRIN, Pierre Auger, IceCube)",
@@ -1090,7 +1092,7 @@
    "person": "oliver",
    "id": "fe4d94eab8ae",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "High-performance Data Readout für das CMS High Granularity Calorimeter (HGCAL)",
@@ -1116,7 +1118,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "877758b73001"
   },
   {
@@ -1143,7 +1145,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "id": "4eaa145b8bce",
@@ -1154,7 +1156,7 @@
    "first_seen": "2026-09-24",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "location": "Heidelberg (~20 min ÖPNV / ~25 min Auto ab Walldorf)",
    "region": "Deutschland",
    "category": "Karriere",
@@ -1198,7 +1200,7 @@
    "last_seen": "2026-11-12",
    "id": "447a4df61404",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "HiWi-Tutorenstellen der Fakultät für Mathematik und Informatik (jedes Semester neu)",
@@ -1221,7 +1223,7 @@
    "person": "oliver",
    "id": "4e2b1ee73a02",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "first_seen": "2026-10-08",
    "is_new": false
@@ -1249,7 +1251,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "id": "8aca25a73775"
   },
   {
@@ -1277,7 +1279,7 @@
    "id": "adfca7875574",
    "deadline": "2026-12-31",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Hydro Summer Internship 2027 (u. a. AI and Digital Materials Characterization, Plasma Burner Technology and Process Modelling)",
@@ -1302,7 +1304,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "id": "a3fcfbd01f78"
   },
   {
@@ -1328,7 +1330,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "d458e912824b"
   },
   {
@@ -1354,7 +1356,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "a16b2f915b84"
   },
   {
@@ -1383,7 +1385,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Astroinformatik, Sternentwicklung und Sternbeobachtung – Initiativbewerbung an die Gruppenleiter",
@@ -1409,7 +1411,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "407bf491bd3e"
   },
   {
@@ -1436,7 +1438,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "410",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "id": "70a9abf84e71",
    "posted": "2026-07-13"
   },
@@ -1465,7 +1467,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "0ea06601665e"
   },
   {
@@ -1494,7 +1496,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Masterprojekt / Kontaktaufnahme am Rosseland Centre for Solar Physics",
@@ -1522,7 +1524,7 @@
    "is_new": false,
    "id": "6ecd5094b146",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Summer Internship Programme 2027",
@@ -1549,7 +1551,7 @@
    "last_seen": "2026-11-12",
    "id": "5139b63198f7",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "deadline": "2027-02-28"
   },
   {
@@ -1576,7 +1578,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "464e0eda8ce9"
   },
   {
@@ -1604,7 +1606,7 @@
    "person": "oliver",
    "id": "8f2ee1fa7c86",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Beiträge zu Astropy (Good First Issues)",
@@ -1631,7 +1633,7 @@
    "is_new": false,
    "id": "23eb12d72aff",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "id": "a5feda7e5564",
@@ -1659,7 +1661,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-09"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Studentische/wissenschaftliche Hilfskraft oder Masterarbeit: Neural Radiance Fields aus LiDAR-Punktwolken",
@@ -1688,7 +1690,7 @@
    "is_new": false,
    "id": "8a83cfa2c1d1",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Studentische oder wissenschaftliche Hilfskraft im Themenbereich Computer Vision",
@@ -1713,7 +1715,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "50ae2f4ede2a"
   },
   {
@@ -1742,7 +1744,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "403",
-   "link_checked": "2026-11-09"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Bachelor-/Masterarbeiten und Mini-Research-Projekte am Heidelberg Collaboratory for Image Processing",
@@ -1767,7 +1769,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "500",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "id": "60af700295a9"
   },
   {
@@ -1779,7 +1781,7 @@
    "first_seen": "2026-10-01",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "location": "Kjeller und Halden (~1,5 Flugstunden ab FRA)",
    "region": "Norwegen",
    "category": "Karriere",
@@ -1820,7 +1822,7 @@
    "person": "oliver",
    "id": "f4dc0e844fbd",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Working Student (f/m/d) – Policy-as-Code Consultant in Hyperspace",
@@ -1847,7 +1849,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "403",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "id": "16a41e4096c6",
    "link_final": "https://jobs.sap.com/en/jobs/"
   },
@@ -1872,7 +1874,7 @@
    "person": "oliver",
    "id": "a4b4c99dee28",
    "link_code": "200",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-05",
    "first_seen": "2026-10-08",
    "is_new": false
@@ -1901,7 +1903,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "7793e683aa8e"
   },
   {
@@ -1916,7 +1918,7 @@
    "score": 52,
    "tier": "interesting",
    "person": "oliver",
-   "why": "Das ist die Seite, auf der das Institut für theoretische Astrophysik der UiO seine eigenen Ausschreibungen veröffentlicht – also genau dort, wo auch das Rosseland Centre sitzt, das dich am meisten interessiert. Ich habe sie heute geöffnet: Sie ist auf Englisch, listet aber im Moment nur eine Stelle als Researcher in Solar Physics mit Frist 15. Oktober 2026, und die setzt eine Promotion voraus – für dich als Bachelor-Student also nichts. Der Wert liegt darin, dass hier Sommer- und Projektstellen zuerst auftauchen, bevor sie irgendwo anders erscheinen. Setz dir die Seite als Lesezeichen und schau alle zwei bis drei Wochen rein, parallel zur Initiativmail an die RoCS-Gruppe, die du ohnehin schon auf der Liste hast.",
+   "why": "Am 16.11.2026 geprüft: Die Stellenseite des ITA sagt im Moment klar „For tiden ingen ledige stillinger\" – es ist aktuell nichts ausgeschrieben, auch keine Sommerjobs. Dasselbe Bild auf der Fakultätsseite der MN-Fakultät: dort stehen nur Doktoranden- und Postdoc-Stellen, und unter den Studentenstellen findet sich lediglich eine Mentorenstelle für den Wissenschaftskommunikations-Kurs MNKOM. Trotzdem bleibt die Seite dein wichtigster Dauerbeobachtungspunkt, weil die bezahlten Sommerprojekte am ITA und am Rosseland Centre erfahrungsgemäß im Winter und Frühjahr direkt hier und über die Studienseiten ausgeschrieben werden. Stunden und Tage: entfällt, das ist eine Quelle, keine Stelle. Nächster Schritt: Seite alle zwei Wochen prüfen und parallel die Initiativbewerbung an die Solarphysik-Gruppe schicken – am ITA läuft erfahrungsgemäß mehr über direkte Ansprache als über Ausschreibungen.",
    "pay": "",
    "skills": [
     "Python",
@@ -1928,7 +1930,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Werkstudent:in Softwareentwicklung",
@@ -1955,7 +1957,7 @@
    "person": "oliver",
    "id": "88ee252dca6f",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "posted": "2026-11-09"
   },
   {
@@ -1982,7 +1984,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "4e3cd6ed4d34"
   },
   {
@@ -2009,7 +2011,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "33c7f9b7ff90"
   },
   {
@@ -2036,7 +2038,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "2cf8b83bcd43"
   },
   {
@@ -2048,7 +2050,7 @@
    "first_seen": "2026-10-01",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "location": "Garching bei München (~3,5 Bahnstunden ab Heidelberg)",
    "region": "Europa",
    "category": "Karriere",
@@ -2056,7 +2058,7 @@
    "status": "program",
    "score": 50,
    "tier": "interesting",
-   "pay": "Reisekosten, Unterkunft im WG-Zimmer und Stipendium für Lebenshaltung",
+   "pay": "Reisekosten, Unterkunft in einer WG in Garching und ein kleines Stipendium für Lebenshaltung",
    "link_code": "200",
    "skills": [
     "Python",
@@ -2064,7 +2066,7 @@
     "NumPy",
     "Linux"
    ],
-   "why": "Sechs Wochen eigenes Forschungsprojekt an der ESO-Zentrale, mit Betreuung durch dortige Astronominnen und Astronomen – genau die Art Erfahrung, die deine Masterbewerbung in Norwegen tragen würde. Ausdrücklich offen für Studierende, die noch nicht im Doktorat sind, also auch für Bachelor; Reisekosten, ein WG-Zimmer und ein Lebenshaltungsstipendium sind enthalten, Bewerbende aus ESO-Mitgliedsstaaten werden bevorzugt. Die Projekte laufen mit echten Teleskopdaten, und aus den Sommerprojekten entstehen regelmäßig Veröffentlichungsbeiträge. Ehrliche Einschränkung: Die Seite zeigt noch den Durchgang 2026 (15. Juni bis 24. Juli), die Termine und die Frist für 2027 sind noch nicht veröffentlicht – erfahrungsgemäß öffnet der Aufruf im Winter. Nächster Schritt: die Seite im Dezember und Januar wöchentlich prüfen und dir schon jetzt zwei Projektideen mit Gaia- oder Euclid-Daten notieren, die du ins Motivationsschreiben setzen kannst. Hinweis zur Region: Das ist ein mehrwöchiges Programm vor Ort, du wohnst dafür einige Wochen am Programmort und arbeitest nicht von Walldorf aus; deshalb Region „Europa“ und Score höchstens 50. Hinweis vom 22.10.2026: Der Server antwortet aktuell mit einem Fehler (HTTP 503), die Seite lädt nicht – das ist ein Serverproblem, keine abgelaufene Stelle; probier es in ein paar Tagen erneut. Stunden/Tage: Die Anzeige nennt keinen Stundenumfang – kläre vor der Bewerbung, ob 10 bis 16 Stunden pro Woche an maximal zwei Tagen gehen (in den Semesterferien gerne mehr).",
+   "why": "Am 16.11.2026 geprüft: Auf eso.org/summerresearch steht weiterhin nur die Ausgabe 2026 (15. Juni bis 24. Juli 2026, sechs Wochen in Garching). Ein Aufruf für 2027 ist noch nicht veröffentlicht, einen Termin nennt die Seite nicht – die Bewerbung läuft über das ESO-Recruitment-Portal. Teilnehmen dürfen alle Studierenden mit Interesse an Astronomie, die noch nicht in einem PhD-Programm sind, Bachelor also ausdrücklich eingeschlossen; ESO zahlt Reisekosten, stellt ein WG-Zimmer und ein kleines Stipendium. Stunden und Tage: Vollzeit über sechs Wochen, das ist reine Semesterferien-Zeit und du wohnst in dieser Zeit in Garching – deshalb Region „Europa\" und gedeckelter Score. Ehrliche Einschränkung: Garching liegt außerhalb deiner Pendelregion, Priorität haben Bewerber aus ESO-Mitgliedsstaaten (Deutschland zählt dazu), und ohne veröffentlichten Aufruf kannst du heute nichts einreichen. Nächster Schritt: diese Seite ab Mitte Dezember monatlich prüfen, der Aufruf 2026 lief im Winter.",
    "link_final": "https://www.eso.org/sci/meetings/2026/SummerResearch2026.html"
   },
   {
@@ -2092,7 +2094,7 @@
    "last_seen": "2026-11-12",
    "id": "e5c62f93b950",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Abschlussarbeit im Bereich humanoide Roboter und KI – fünf wählbare Themen",
@@ -2117,7 +2119,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "fehler",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "2c55a90282f9"
   },
   {
@@ -2143,7 +2145,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "fehler",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "b8b58d8cebf5"
   },
   {
@@ -2170,7 +2172,7 @@
    "person": "oliver",
    "id": "d78706d1256c",
    "link_code": "404",
-   "link_checked": "2026-11-09"
+   "link_checked": "2026-11-16"
   },
   {
    "id": "d47ecb1b9256",
@@ -2196,7 +2198,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Sommerjobber i KSAT",
@@ -2223,7 +2225,7 @@
    "last_seen": "2026-11-05",
    "id": "a267d32b49b5",
    "link_code": "403",
-   "link_checked": "2026-11-09"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "arbeidsplassen.nav.no – offizielles norwegisches Stellenportal, Suche „sommerjobb 2027 utvikler“",
@@ -2247,7 +2249,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "f3a69c442218",
    "link_final": "https://arbeidsplassen.nav.no/stillinger?q=sommerjobb+2027+utvikler&sort=published&v=6"
   },
@@ -2275,7 +2277,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "c184537c7149"
   },
   {
@@ -2304,7 +2306,7 @@
    "last_seen": "2026-11-12",
    "id": "82f9f2ca2d48",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Astropy: Einstieg über Package-novice und Effort-low",
@@ -2332,7 +2334,7 @@
    "person": "oliver",
    "id": "870aac7f3bbe",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "CERN Summer Student Programme",
@@ -2358,7 +2360,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "6f1677a8a59d",
    "link_final": "https://careers.cern/programmes/summer-studentship/"
   },
@@ -2387,7 +2389,7 @@
    "last_seen": "2026-11-12",
    "id": "b7e1c3e40bbd",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Stellen und Abschlussarbeiten der Abteilung Data Exploitation Methods (DEM)",
@@ -2413,7 +2415,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "db2d8cf16187"
   },
   {
@@ -2441,7 +2443,7 @@
    "is_new": false,
    "id": "3565e3c8b50c",
    "link_code": "403",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "link_final": "https://jobs.sap.com/en/jobs/"
   },
   {
@@ -2468,7 +2470,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "52fd3b1b5f49"
   },
   {
@@ -2494,7 +2496,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "id": "11f14cb17c92"
   },
   {
@@ -2522,7 +2524,7 @@
    "person": "oliver",
    "id": "762614b51f5b",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "id": "41d0fcc76226",
@@ -2547,7 +2549,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "fehler",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Praktikums- und Jobbörse der Fakultät Wirtschaftsinformatik",
@@ -2573,7 +2575,7 @@
    "person": "oliver",
    "id": "27277b68e509",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Young Graduate Trainee Programme",
@@ -2600,7 +2602,7 @@
    "person": "oliver",
    "id": "60c29b02c951",
    "link_code": "404",
-   "link_checked": "2026-11-09"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Sommerjobb 2027 - laufende Ausschreibungen IT-Entwicklung",
@@ -2626,7 +2628,7 @@
    "is_new": false,
    "id": "578176ea42a5",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Abschlussarbeit im Bereich Industrial Security (Bachelor oder Master)",
@@ -2650,7 +2652,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "fehler",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "14e439fdb772"
   },
   {
@@ -2676,7 +2678,7 @@
    "person": "oliver",
    "id": "8838f2ce788e",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "IAESTE – vermittelte bezahlte Fachpraktika im Ausland (Norwegen ist Mitgliedsland)",
@@ -2701,7 +2703,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "34acba6d4476"
   },
   {
@@ -2713,7 +2715,7 @@
    "first_seen": "2026-10-01",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "location": "Karlsruhe (~45 min ÖPNV / ~45 min Auto ab Walldorf)",
    "region": "Deutschland",
    "category": "Karriere",
@@ -2755,7 +2757,7 @@
    "person": "oliver",
    "id": "8a072995bff1",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "id": "e1d5149f98cf",
@@ -2782,7 +2784,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Working-Student-Stellen am Standort Walldorf",
@@ -2809,7 +2811,7 @@
    "is_new": false,
    "id": "e8acf27cea60",
    "link_code": "403",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "ndcube – koordinaten-bewusste N-dimensionale Arrays",
@@ -2835,7 +2837,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "484c338f41d9"
   },
   {
@@ -2863,7 +2865,7 @@
    "last_seen": "2026-11-12",
    "id": "6d82a53a16ac",
    "link_code": "403",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Working Student / Werkstudent Stellen Walldorf",
@@ -2891,7 +2893,7 @@
    "is_new": false,
    "id": "2c567a6650f2",
    "link_code": "403",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Bachelor-Zulassung über Samordna opptak – Frist 15. April",
@@ -2916,7 +2918,7 @@
    "id": "b51fe0e4386f",
    "deadline": "2027-04-15",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "link_final": "https://www.samordnaopptak.no/english/"
   },
   {
@@ -2941,7 +2943,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "65f09136e43f",
    "posted": "2026-09-14"
   },
@@ -2969,7 +2971,7 @@
    "person": "oliver",
    "id": "063be75bd0a4",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Code/Astro – Workshop für Open-Source-Softwareentwicklung in der Astronomie",
@@ -2994,7 +2996,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "4aab73b52f71"
   },
   {
@@ -3023,7 +3025,7 @@
    "person": "oliver",
    "id": "fbba49dca3b5",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Sammelseite: Sommerjobb 2027 auf FINN Jobb",
@@ -3049,7 +3051,7 @@
    "is_new": false,
    "id": "c5a5d3eafe8e",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Werkstudent*in im Bereich emulator-basiertes Fuzzing",
@@ -3074,7 +3076,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "fehler",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "6fd4a4c70e21"
   },
   {
@@ -3099,7 +3101,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "127a82f0557e"
   },
   {
@@ -3111,7 +3113,7 @@
    "first_seen": "2026-10-01",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "location": "Karlsruhe (~45 min ÖPNV / ~45 min Auto ab Walldorf)",
    "region": "Deutschland",
    "category": "Karriere",
@@ -3137,7 +3139,7 @@
    "first_seen": "2026-10-01",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "location": "Karlsruhe (~45 min ÖPNV / ~45 min Auto ab Walldorf)",
    "region": "Deutschland",
    "category": "Karriere",
@@ -3179,7 +3181,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "fe6e7a719f06"
   },
   {
@@ -3203,7 +3205,7 @@
    "person": "oliver",
    "id": "80eec98c44f2",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "first_seen": "2026-10-08",
    "is_new": false,
@@ -3232,7 +3234,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "id": "524d25563615",
    "posted": "2024-10-10"
   },
@@ -3255,7 +3257,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "6c8105ec9d87",
    "link_final": "https://www.uio.no/english/studies/summerschool/"
   },
@@ -3282,7 +3284,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "5e133fe85a60"
   },
   {
@@ -3308,7 +3310,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "fehler",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "79af5ee2c4f5"
   },
   {
@@ -3332,7 +3334,7 @@
    "person": "oliver",
    "id": "ed07aa6e88c3",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "first_seen": "2026-10-08",
    "is_new": false,
@@ -3361,7 +3363,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "f4013b469a34"
   },
   {
@@ -3387,7 +3389,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "4d5b9fc453db"
   },
   {
@@ -3414,7 +3416,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "id": "1c980c782828"
   },
   {
@@ -3436,7 +3438,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "d17a03aea66f",
    "link_final": "https://www.ntnu.edu/web/nox"
   },
@@ -3464,7 +3466,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Online-Jobbörse des Studierendenwerks",
@@ -3491,7 +3493,7 @@
    "person": "oliver",
    "id": "01eb47c2118b",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "link_final": "https://www.stw.uni-heidelberg.de/beratung-service/online-jobboerse/"
   },
   {
@@ -3517,7 +3519,7 @@
    "person": "oliver",
    "id": "99ddabec0f69",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Werkstudentenstellen IT in Heidelberg (u. a. HMS Analytical Software, usd AG)",
@@ -3542,7 +3544,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "a90c10d7620d"
   },
   {
@@ -3568,7 +3570,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "b97926405fa0"
   },
   {
@@ -3582,7 +3584,7 @@
    "score": 40,
    "tier": "interesting",
    "person": "oliver",
-   "why": "Die offizielle Timeline-Seite, und damit die einzige verlässliche Quelle für die Frage, wann du dich bewerben musst. Neuestes dort veröffentlichtes Programmjahr ist 2026, mit Contributor-Bewerbungsfenster vom 16. März 18:00 UTC bis zum 31. März 18:00 UTC. Das Fenster lag in den letzten Jahren stabil im März, du kannst also für 2027 damit planen und bis dahin die Vorleistung bei SunPy oder astroquery aufbauen, ohne die OpenAstronomy nicht nimmt. Ehrliche Einschränkung: Für 2027 ist dort noch nichts publiziert, und die Stipendienhöhe steht nicht auf dieser Seite; die Programmseite summerofcode.withgoogle.com liefert nur JavaScript-gerenderten Inhalt und war nicht lesbar. Konkreter nächster Schritt: Erinnerung auf Anfang Februar setzen, dann stehen Organisationen und Zeitplan fest. Heute erneut geprüft: Die Timeline-Seite nennt noch keine Termine für 2027, die letzten gelisteten sind die von 2026 (Orga-Bekanntgabe 19.02., Bewerbungsfenster 16.–31.03.). Plane also damit, dass das Fenster wieder im März liegt, und nutze den Winter für erste gemergte Pull Requests.",
+   "why": "Der offizielle GSoC-Zeitplan ist am 16.11.2026 geprüft und zeigt weiterhin ausschließlich die Daten für 2026 – für 2027 ist noch nichts veröffentlicht. Als Planungsanker gilt das wiederkehrende Muster: Organisationen bewerben sich im Januar, die Liste der akzeptierten Organisationen erscheint Mitte/Ende Februar, das Bewerbungsfenster für Contributor liegt in der zweiten Märzhälfte (2026: 16. bis 31. März), Coding startet Ende Mai. Für dich heißt das: Dezember und Januar nutzen, um bei OpenAstronomy, Astropy oder SunPy sichtbar zu werden (Issues lesen, kleine Pull Requests), damit du im März ein Proposal mit Vorgeschichte abgibst. Stunden: frei einteilbar, in der Vorlesungszeit problemlos mit 10–16 h vereinbar, das Projekt selbst läuft über die Semesterferien. Nächster Schritt: diese Seite Mitte Januar erneut prüfen.",
    "pay": "keine Angabe auf dieser Seite",
    "skills": [
     "Python",
@@ -3593,7 +3595,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "872a633d105d",
    "link_final": "https://developers.google.com/open-source/gsoc/timeline?hl=de"
   },
@@ -3621,7 +3623,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Initiativbewerbung Forschung – ML, Bildanalyse und Erdbeobachtung",
@@ -3646,7 +3648,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "404",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "id": "d181f0706deb"
   },
   {
@@ -3668,7 +3670,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "c7584e16e258"
   },
   {
@@ -3694,7 +3696,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "ae11d1e19001"
   },
   {
@@ -3722,7 +3724,7 @@
    "is_new": false,
    "id": "4fac4ff287d1",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "posted": "2026-10-14"
   },
   {
@@ -3747,7 +3749,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "ddcc13ba8d56"
   },
   {
@@ -3770,8 +3772,8 @@
    "first_seen": "2026-10-05",
    "last_seen": "2026-11-05",
    "is_new": false,
-   "link_code": "200",
-   "link_checked": "2026-11-09",
+   "link_code": "0",
+   "link_checked": "2026-11-16",
    "id": "7ed4c7ed9a34"
   },
   {
@@ -3797,7 +3799,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "98dc56d3a9a0",
    "link_final": "https://jobs.dkfz.de/en/jobs/iframe"
   },
@@ -3824,7 +3826,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "6b334827290f"
   },
   {
@@ -3847,7 +3849,7 @@
    "is_new": false,
    "id": "5ca07f0b63b9",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "stellenwerk Heidelberg – Hochschul-Jobportal (Werkstudent, Praktikum, Minijob)",
@@ -3857,9 +3859,9 @@
    "category": "Karriere",
    "type": "Werkstudent",
    "status": "source",
-   "score": 22,
+   "score": 20,
    "tier": "backup",
-   "why": "stellenwerk ist das offizielle Jobportal der Hochschulen in Heidelberg, Mannheim und Karlsruhe und damit die erste Adresse für Werkstudenten-, HiWi- und Nebenjobs in deiner Pendelregion – die Anzeigen dort sind praktisch alle auf 10–20 Std./Woche ausgelegt. Ehrliche Einschränkung: die Jobbörse selbst lädt ihre Treffer per JavaScript nach, die Filter-URLs (Werkstudent, Praktikum, Nebenjob) liefern beim Abruf von außen einen Fehler, und die Standortseite Heidelberg verlinkt die Börse nicht im HTML. Ich konnte deshalb am 02.11.2026 keine einzelne Anzeige von hier bestätigen – der Eintrag bleibt bewusst „source\". Stunden und Tage stehen jeweils in der Einzelanzeige. Nächster Schritt: ruf stellenwerk.de/heidelberg und stellenwerk.de/mannheim selbst im Browser auf, filtere auf Werkstudent plus IT/Naturwissenschaft und leg dir dort einen Job-Alert an – dann kommen die Treffer per Mail.",
+   "why": "Achtung, in diesem Lauf nachgeprüft: stellenwerk Heidelberg betreibt keine eigene Jobbörse mehr. Die Seite lädt zwar (HTTP 200), zeigt aber nur noch Ratgebertexte und verweist ausdrücklich auf die Standorte Mannheim und Mainz; eine Unterseite /heidelberg/jobboerse gibt es nicht mehr (404). Als Quelle für Werkstudenten- und Minijobs in Heidelberg ist sie damit praktisch wertlos geworden – nutze stattdessen stellenwerk Mannheim, die Jobbörse der Bundesagentur und die Aushänge der Uni Heidelberg. Stunden und Tage: entfällt, das ist eine Quelle, keine Stelle. Nächster Schritt: Lesezeichen auf stellenwerk Mannheim umstellen.",
    "pay": "",
    "skills": [],
    "url": "https://www.stellenwerk.de/heidelberg",
@@ -3868,7 +3870,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "d1e9d6466486"
   },
   {
@@ -3896,7 +3898,7 @@
    "is_new": false,
    "id": "376219777fb9",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "link_final": "https://www.esa.int/careers/careers/launch-your-career/entry-level-progammes/student-internships"
   },
   {
@@ -3927,7 +3929,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Sommerjobb IFE Halden 2027 - divisjon Kjernekraft (Applied Data Science)",
@@ -3939,7 +3941,6 @@
    "status": "verified",
    "score": 62,
    "pay": "nach Vereinbarung (etter avtale)",
-   "deadline": "2026-11-15",
    "skills": [
     "Python",
     "Machine Learning",
@@ -3948,7 +3949,7 @@
     "Risikoanalyse"
    ],
    "url": "https://www.finn.no/job/ad/478074499",
-   "why": "Drei Plätze für sechs bis acht Wochen in den Forschungsabteilungen von IFE, unter anderem in Applied Data Science, Risk & Security, Digital Sovereignty und VR/AR, betreut von erfahrenen Forschenden und mit teils eigenständigen Aufgaben. Besonders relevant für dich: wer später eine Masterarbeit bei IFE schreiben will, wird laut Anzeige bei der Auswahl priorisiert, und das ist genau die Brücke von Sommerjob zu Masterarbeit, die du suchst. Als Arbeitssprachen sind Norwegisch und Englisch genannt, Norwegisch wird nicht ausdrücklich verlangt, die Anzeige selbst ist aber norwegisch, du musst sie also übersetzen. Harte Einschränkung: du musst sicherheitsmäßig freigegeben werden, es gibt eine Hintergrundprüfung und Fragen zu Bindungen an Hochrisikoländer, als Deutscher machbar, kostet aber Zeit. Nächster Schritt: bis 15.11.2026 CV, Zeugnisse, Notenauszug und ein Anschreiben einreichen, in dem du Applied Data Science als Wunschabteilung nennst und deine Masterarbeits-Absicht in Norwegen erwähnst. Am 29.10.2026 erneut geöffnet: lebt, Frist 15.11.2026, Halden; Arbeitssprachen Norsk und Engelsk.",
+   "why": "Drei Plätze für sechs bis acht Wochen in den Forschungsabteilungen von IFE, unter anderem in Applied Data Science, Risk & Security, Digital Sovereignty und VR/AR, betreut von erfahrenen Forschenden und mit teils eigenständigen Aufgaben. Besonders relevant für dich: wer später eine Masterarbeit bei IFE schreiben will, wird laut Anzeige bei der Auswahl priorisiert, und das ist genau die Brücke von Sommerjob zu Masterarbeit, die du suchst. Als Arbeitssprachen sind Norwegisch und Englisch genannt, Norwegisch wird nicht ausdrücklich verlangt, die Anzeige selbst ist aber norwegisch, du musst sie also übersetzen. Harte Einschränkung: du musst sicherheitsmäßig freigegeben werden, es gibt eine Hintergrundprüfung und Fragen zu Bindungen an Hochrisikoländer, als Deutscher machbar, kostet aber Zeit. Nächster Schritt: bis 15.11.2026 CV, Zeugnisse, Notenauszug und ein Anschreiben einreichen, in dem du Applied Data Science als Wunschabteilung nennst und deine Masterarbeits-Absicht in Norwegen erwähnst. Am 29.10.2026 erneut geöffnet: lebt, Frist 15.11.2026, Halden; Arbeitssprachen Norsk und Engelsk. Die in der Anzeige genannte Bewerbungsfrist (2026-11-15) ist inzwischen abgelaufen – prüfe, ob die Stelle für 2027 neu ausgeschrieben wird, oder frag per Mail nach.",
    "person": "oliver",
    "id": "d9efbf610f12",
    "tier": "must_apply",
@@ -3956,7 +3957,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "posted": "2026-10-06"
   },
   {
@@ -3969,7 +3970,6 @@
    "status": "dead",
    "score": 60,
    "pay": "Competitive compensation (kein Betrag genannt)",
-   "deadline": "2026-11-08",
    "skills": [
     "Python",
     "Datenanalyse",
@@ -3977,7 +3977,7 @@
     "Linux"
    ],
    "url": "https://arbeidsplassen.nav.no/stillinger/stilling/cdfe667d-4a51-44b2-95d7-56966ea2b95e",
-   "why": "Golar vergibt 13 Sommerplätze über sechs bis acht Wochen, und drei davon sind für dich interessant: Digital Operations & Industrial AI Engineer, IT Infrastructure und IT Security. Die Anzeige verlangt ausdrücklich exzellentes Englisch in Wort und Schrift und nennt Norwegisch nur als mögliche, nicht erforderliche Arbeitssprache, das ist eine der wenigen klar englischsprachigen Stellen in dieser Runde. Einschränkung: gesucht sind Studierende im 3. oder 4. Studienjahr mit Interesse an Energie und Offshore, du musst deine Motivation für die Branche also glaubhaft machen, und du musst zwingend dein Wunschprojekt angeben, sonst wirst du nicht berücksichtigt. Zweite Einschränkung: zwei der Projekte sitzen in London, nicht in Norwegen, achte beim Ausfüllen darauf. Nächster Schritt: bis 08.11.2026 CV und Notenauszug über das Portal einreichen, mit Digital Operations & Industrial AI Engineer als erster Wahl, und bewirb dich früh, da laufend ausgewertet wird. Stunden/Tage: Die Anzeige nennt keinen Stundenumfang – kläre vor der Bewerbung, ob 10 bis 16 Stunden pro Woche an maximal zwei Tagen gehen (in den Semesterferien gerne mehr). Am 29.10.2026 erneut geöffnet: lebt, Frist 8.11.2026, Oslo; die Anzeige bittet ausdrücklich „søk snarest mulig\", weil laufend ausgewertet wird – früh einreichen lohnt. Stand 09.11.2026: Die Bewerbungsfrist 08.11.2026 ist abgelaufen, die Stelle ist damit zu – der Eintrag bleibt nur stehen, damit du siehst, dass du sie knapp verpasst hast.",
+   "why": "Golar vergibt 13 Sommerplätze über sechs bis acht Wochen, und drei davon sind für dich interessant: Digital Operations & Industrial AI Engineer, IT Infrastructure und IT Security. Die Anzeige verlangt ausdrücklich exzellentes Englisch in Wort und Schrift und nennt Norwegisch nur als mögliche, nicht erforderliche Arbeitssprache, das ist eine der wenigen klar englischsprachigen Stellen in dieser Runde. Einschränkung: gesucht sind Studierende im 3. oder 4. Studienjahr mit Interesse an Energie und Offshore, du musst deine Motivation für die Branche also glaubhaft machen, und du musst zwingend dein Wunschprojekt angeben, sonst wirst du nicht berücksichtigt. Zweite Einschränkung: zwei der Projekte sitzen in London, nicht in Norwegen, achte beim Ausfüllen darauf. Nächster Schritt: bis 08.11.2026 CV und Notenauszug über das Portal einreichen, mit Digital Operations & Industrial AI Engineer als erster Wahl, und bewirb dich früh, da laufend ausgewertet wird. Stunden/Tage: Die Anzeige nennt keinen Stundenumfang – kläre vor der Bewerbung, ob 10 bis 16 Stunden pro Woche an maximal zwei Tagen gehen (in den Semesterferien gerne mehr). Am 29.10.2026 erneut geöffnet: lebt, Frist 8.11.2026, Oslo; die Anzeige bittet ausdrücklich „søk snarest mulig\", weil laufend ausgewertet wird – früh einreichen lohnt. Stand 09.11.2026: Die Bewerbungsfrist 08.11.2026 ist abgelaufen, die Stelle ist damit zu – der Eintrag bleibt nur stehen, damit du siehst, dass du sie knapp verpasst hast. Die in der Anzeige genannte Bewerbungsfrist (2026-11-08) ist inzwischen abgelaufen – prüfe, ob die Stelle für 2027 neu ausgeschrieben wird, oder frag per Mail nach.",
    "person": "oliver",
    "id": "e5a6f5ff4df4",
    "tier": "backup",
@@ -3985,7 +3985,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-09"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Summer Interns 2027 - Software im Dreierteam",
@@ -3997,7 +3997,6 @@
    "status": "verified",
    "score": 58,
    "pay": "",
-   "deadline": "2026-11-12",
    "skills": [
     "Python",
     "Git",
@@ -4006,7 +4005,7 @@
     "Frontend"
    ],
    "url": "https://www.finn.no/job/ad/478573123",
-   "why": "Drei Studierende bilden ein Team und bauen über den Sommer wie ein Mini-Startup neue Software für echte Probleme in der Energielogistik, begleitet von einem Frontend-Mentor, einem Backend-Mentor und einer Projektleitung. Die Anzeige ist komplett auf Englisch geschrieben und erwähnt Norwegisch an keiner Stelle, für dich ohne Norwegischkenntnisse also ein realistischer Einstieg. Gesucht sind Studierende der Informatik im letzten oder vorletzten Bachelor- oder Masterjahr, das passt auf dich, und Projekt- oder Vereinserfahrung ist ein Plus, aber keine Bedingung. Einschränkung: kein Homeoffice, du musst für den Sommer nach Stavanger ziehen, und die Anzeige nennt widersprüchliche Fristangaben, Kabal interviewt laufend. Nächster Schritt: bewirb dich in den nächsten Tagen und nicht erst zur Frist, und nenne im Anschreiben deine Docker- und Git-Praxis sowie dein Ziel, in Norwegen zu studieren und zu bleiben. Stunden/Tage: Die Anzeige nennt keinen Stundenumfang – kläre vor der Bewerbung, ob 10 bis 16 Stunden pro Woche an maximal zwei Tagen gehen (in den Semesterferien gerne mehr). Am 29.10.2026 erneut geöffnet: lebt, zuletzt am 26.10.2026 geändert, Frist 12.11.2026 – das Feld „Søknadsfrist\" sagt allerdings „Snarest\", also sofort bewerben. Anzeige auf Englisch, keine Norwegisch-Anforderung.",
+   "why": "Drei Studierende bilden ein Team und bauen über den Sommer wie ein Mini-Startup neue Software für echte Probleme in der Energielogistik, begleitet von einem Frontend-Mentor, einem Backend-Mentor und einer Projektleitung. Die Anzeige ist komplett auf Englisch geschrieben und erwähnt Norwegisch an keiner Stelle, für dich ohne Norwegischkenntnisse also ein realistischer Einstieg. Gesucht sind Studierende der Informatik im letzten oder vorletzten Bachelor- oder Masterjahr, das passt auf dich, und Projekt- oder Vereinserfahrung ist ein Plus, aber keine Bedingung. Einschränkung: kein Homeoffice, du musst für den Sommer nach Stavanger ziehen, und die Anzeige nennt widersprüchliche Fristangaben, Kabal interviewt laufend. Nächster Schritt: bewirb dich in den nächsten Tagen und nicht erst zur Frist, und nenne im Anschreiben deine Docker- und Git-Praxis sowie dein Ziel, in Norwegen zu studieren und zu bleiben. Stunden/Tage: Die Anzeige nennt keinen Stundenumfang – kläre vor der Bewerbung, ob 10 bis 16 Stunden pro Woche an maximal zwei Tagen gehen (in den Semesterferien gerne mehr). Am 29.10.2026 erneut geöffnet: lebt, zuletzt am 26.10.2026 geändert, Frist 12.11.2026 – das Feld „Søknadsfrist\" sagt allerdings „Snarest\", also sofort bewerben. Anzeige auf Englisch, keine Norwegisch-Anforderung. Die in der Anzeige genannte Bewerbungsfrist (2026-11-12) ist inzwischen abgelaufen – prüfe, ob die Stelle für 2027 neu ausgeschrieben wird, oder frag per Mail nach.",
    "person": "oliver",
    "id": "94d361c96c22",
    "tier": "must_apply",
@@ -4014,7 +4013,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "posted": "2026-10-12"
   },
   {
@@ -4044,7 +4043,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "posted": "2026-10-09"
   },
   {
@@ -4072,7 +4071,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "posted": "2026-10-12"
   },
   {
@@ -4101,7 +4100,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Austauschsemester an der NTNU - Nominierungs- und Bewerbungsfristen",
@@ -4128,7 +4127,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Austausch an der Universität Bergen - Fristen und Unterlagen",
@@ -4155,7 +4154,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Zulassung als Erasmus+-Austauschstudent an der Universität Oslo",
@@ -4183,7 +4182,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "IAESTE Fachpraktikum - Vorbewerbung für die Praktika 2027",
@@ -4210,7 +4209,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Space Physics mit EISCAT-Radardaten und Aurolab - Thesis-Kooperation",
@@ -4238,7 +4237,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "link_final": "https://en.uit.no/education/program/area?p_document_id=270600"
   },
   {
@@ -4266,7 +4265,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "link_final": "https://www.mn.uio.no/fysikk/english/research/projects/4dspace/education/001_bachelor.html"
   },
   {
@@ -4291,7 +4290,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "403",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Bachelorarbeit: Machine-learning-gestützte Detektion am Cryogenic Storage Ring",
@@ -4318,7 +4317,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Bachelorarbeiten in Datenanalyse, Software und Computing (CMS, Belle II)",
@@ -4347,7 +4346,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Bachelorprojekte in LHC-Phänomenologie und Machine Learning",
@@ -4375,7 +4374,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "403",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Bachelor- und Masterarbeiten im KATRIN-Neutrinoexperiment (Analyse und Simulation)",
@@ -4403,7 +4402,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Bachelor- und Masterarbeiten sowie Physikpraktika ab Herbst 2026",
@@ -4430,7 +4429,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Bezahltes Praktikum oder HiWi-Stelle in der Electronic Visions Group (BrainScaleS)",
@@ -4459,7 +4458,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Projektpraktika und kleine Forschungsprojekte für Bachelorstudierende",
@@ -4488,7 +4487,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "fehler",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Bachelorarbeit in neuromorphem Rechnen (BrainScaleS)",
@@ -4516,7 +4515,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "EUMETSAT Internship Programme (Satellitenmeteorologie, Weltraumsysteme)",
@@ -4543,7 +4542,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Werkstudierende im Bereich NLP (Autorschaftsanalyse, KI-Textdetektion)",
@@ -4569,7 +4568,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "fehler",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Praktikum am 72-cm-Waltz-Teleskop (Spektroskopie, Exoplanetensuche)",
@@ -4595,7 +4594,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Praktikum Informatik / Softwaretechnik in der Automatisierungstechnik",
@@ -4621,7 +4620,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-09"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Praktikum Predictive Maintenance (Asset Monitoring Solutions)",
@@ -4648,7 +4647,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-09"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Praktikum oder Abschlussarbeit Automation and Information Technology",
@@ -4676,7 +4675,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "403",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Abschlussarbeit oder Praktikum: Modellbasierte Regelungstechnik",
@@ -4703,7 +4702,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "403",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "SAP iXp Intern (f/m/d) - Software Developer",
@@ -4730,7 +4729,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-09"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Werkstudent (w/m/d) Shared Network Infrastructure",
@@ -4757,7 +4756,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "link_final": "https://job-boards.eu.greenhouse.io/ionos?error=true"
   },
   {
@@ -4784,7 +4783,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "403",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Werkstudent:in im Bereich Data & AI",
@@ -4812,7 +4811,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "410",
-   "link_checked": "2026-11-09"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Working Student (f/m/d) Machine Translation Application Developer",
@@ -4838,7 +4837,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "403",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Praktikum Fabrikdatenanalyst (m/w/d)",
@@ -4863,7 +4862,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "403",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Bachelor- oder Masterthesis Battery Component Development (FEM und KI-Surrogatmodelle)",
@@ -4890,7 +4889,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "403",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Werkstudent Embedded Software Developer (hardwarenahe Software)",
@@ -4915,7 +4914,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "410",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "posted": "2026-05-19"
   },
   {
@@ -4943,7 +4942,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "403",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Working Student Data Science (bis zu 100 Prozent remote)",
@@ -4970,7 +4969,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "410",
-   "link_checked": "2026-11-09"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "specutils - Astropy-Paket für Spektren: Bugfixes, Features, Doku",
@@ -4997,7 +4996,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "link_final": "https://docs.astropy.org/projects/specutils/en/stable/contributing.html"
   },
   {
@@ -5025,7 +5024,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "2027 Summer Interns – Open-Source-Entwicklung an Vespa (Suchmaschine und Vektordatenbank)",
@@ -5054,7 +5053,7 @@
    "first_seen": "2026-10-15",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Summer Internship 2027 – Prototypen und Softwareprojekte im Dreierteam",
@@ -5081,7 +5080,7 @@
    "first_seen": "2026-10-15",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Masterarbeit und Initiativbewerbung am norwegischen Klima- und Umweltforschungsinstitut",
@@ -5107,7 +5106,7 @@
    "first_seen": "2026-10-15",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Praktikum, Werkstudententätigkeit und Abschlussarbeiten am Stammsitz Bruchsal",
@@ -5133,7 +5132,7 @@
    "first_seen": "2026-10-15",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Werkstudentenstellen im Stellenportal (aktuell nichts Technisches offen)",
@@ -5158,7 +5157,7 @@
    "first_seen": "2026-10-15",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "id": "5d6b41a6974e",
@@ -5168,7 +5167,7 @@
    "first_seen": "2026-10-18",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "location": "Wiesloch (~5 min Bahn / ~10 min Auto ab Walldorf)",
    "region": "Deutschland",
    "category": "Ferienjob",
@@ -5194,7 +5193,7 @@
    "first_seen": "2026-10-18",
    "last_seen": "2026-11-05",
    "is_new": false,
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "location": "Hockenheim, Speyer oder Schifferstadt (~20–30 min Bahn / ~15–25 min Auto ab Walldorf)",
    "region": "Deutschland",
    "category": "Ferienjob",
@@ -5219,19 +5218,19 @@
    "first_seen": "2026-10-18",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "location": "Heidelberg, Im Breitspiel (~25 min Bahn und Bus / ~15 min Auto ab Walldorf)",
    "region": "Deutschland",
    "category": "Ferienjob",
    "type": "Nebenjob",
-   "status": "verified",
+   "status": "dead",
    "score": 30,
    "tier": "backup",
    "pay": "13,90 €/h",
    "skills": [
     "Zuverlässigkeit"
    ],
-   "link_code": "200",
+   "link_code": "410",
    "why": "Die Aufgabe: Waren verräumen, Regale und Warenträger auffüllen, Arbeitsplatz sauber hinterlassen – in einem Supermarkt im Gewerbegebiet Im Breitspiel, also am nächstgelegenen Heidelberger Zipfel, nur zehn Autominuten von Walldorf. Kundenkontakt: gering, du räumst ein, berätst nicht; ganz ohne Publikum ist es aber nicht, weil vormittags der Laden geöffnet ist. Arbeitszeiten: montags, dienstags, freitags und samstags von 8:00 bis etwa 12:00, Einsatztage werden in der Schichtplanung festgelegt. Bezahlung: 13,90 €/h, das ist exakt der gesetzliche Mindestlohn 2026, mehr nicht. Ehrliche Einschränkung: Die Vormittage unter der Woche kollidieren mit Vorlesungen – der Job passt nur, wenn du Montag, Dienstag und Freitag vormittags frei hast, sonst bleibt der Samstag. Nächster Schritt: Sicherheitsabfrage auf der Anzeige lösen und mit der Angabe bewerben, welche der vier Tage du zuverlässig abdecken kannst. Am 29.10.2026 erneut geöffnet: lebt, laut Seite gestern veröffentlicht, 13,90 €/h – genau der aktuelle Mindestlohn. Wichtig für deinen Stundenrahmen: Die Anzeige nennt Einsätze Montag, Dienstag, Freitag und Samstag von 8 bis etwa 12 Uhr, also bis zu vier kurze Tage und rund 16 Std./Woche. Vier Vormittage sind zwei zu viel; die Tage werden laut Anzeige aber eingeteilt, also nur bewerben, wenn du zwei Tage fest vereinbaren kannst. Deshalb 30 statt 32 Punkte.",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003856457-S",
    "posted": "2026-10-14"
@@ -5244,7 +5243,7 @@
    "first_seen": "2026-10-18",
    "last_seen": "2026-11-05",
    "is_new": false,
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "location": "Hambrücken (~55 min Bahn mit Umstieg / ~30 min Auto ab Walldorf)",
    "region": "Deutschland",
    "category": "Ferienjob",
@@ -5257,7 +5256,7 @@
     "Sorgfalt",
     "Schichtbereitschaft"
    ],
-   "link_code": "200",
+   "link_code": "410",
    "why": "Die Aufgabe: Sorgfältige Verpackungsarbeiten, Kontrolle und Dokumentation sowie Bedienen und Überwachen von Maschinen bei einem Hersteller von Aluminium- und Kunststofftuben. Kundenkontakt: keiner. Arbeitszeiten: Vollzeit oder Teilzeit, früh, spät oder nachts, mit Wechselschicht oder Dauernachtschicht – unbefristet. Bezahlung: nach M+E-Tarif mit Zuschlägen, einen Betrag nennt die Anzeige nicht, frag ihn also vor der Bewerbung ab. Ehrliche Einschränkung: Hambrücken liegt bei Bruchsal, mit dem Auto gerade noch im Rahmen, mit der Bahn deutlich über einer Stunde – und ein fester Wechselschichtplan passt schlecht zum Semester. Interessant wird die Stelle vor allem als Ferienjob in den Semesterferien, wenn du Vollzeit arbeiten kannst. Nächster Schritt: Ramona Krämer unter 07255/715-480 anrufen und fragen, ob Einsätze nur in den Semesterferien gehen.",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1202746107-S",
    "posted": "2025-06-10"
@@ -5270,7 +5269,7 @@
    "first_seen": "2026-10-18",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "location": "Remote von Walldorf aus (keine Fahrzeit)",
    "region": "Remote",
    "category": "Ferienjob",
@@ -5295,7 +5294,7 @@
    "first_seen": "2026-10-18",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "location": "Karlsruhe (~45 min Bahn / ~40 min Auto ab Walldorf), Teile remote möglich",
    "region": "Deutschland",
    "category": "Karriere",
@@ -5320,7 +5319,7 @@
    "first_seen": "2026-10-18",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "location": "Weinheim (~50 min Bahn mit Umstieg / ~35 min Auto ab Walldorf)",
    "region": "Deutschland",
    "category": "Karriere",
@@ -5345,7 +5344,7 @@
    "first_seen": "2026-10-18",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "location": "Oslo (~1 Flugstunde ab FRA)",
    "region": "Norwegen",
    "category": "Karriere",
@@ -5388,7 +5387,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "403",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "posted": "2026-10-08",
    "link_final": "https://www.sintef.no/en/sintef-group/career/vacant-positions/?notfoundredirect=True"
   },
@@ -5418,7 +5417,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "404",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "posted": "2026-10-09"
   },
   {
@@ -5447,7 +5446,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "posted": "2026-10-19"
   },
   {
@@ -5470,7 +5469,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "link_final": "https://www.arbeitsagentur.de/jobsuche/suche?was=Lager&wo=Walldorf%20(Baden)&umkreis=20&arbeitszeit=mj&suchbereich=jobs"
   },
   {
@@ -5493,7 +5492,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "403",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "id": "d140f72b4a49",
@@ -5515,8 +5514,8 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
-   "posted": "2026-11-02"
+   "link_checked": "2026-11-16",
+   "posted": "2026-11-03"
   },
   {
    "employer": "HMS Analytical Software GmbH",
@@ -5526,7 +5525,7 @@
    "first_seen": "2026-10-19",
    "last_seen": "2026-11-05",
    "is_new": false,
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "location": "Heidelberg (~15 min Bahn / ~20 min Auto ab Walldorf)",
    "region": "Deutschland",
    "category": "Karriere",
@@ -5552,7 +5551,7 @@
    "first_seen": "2026-10-19",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "location": "Mannheim (~30 min Bahn / ~30 min Auto ab Walldorf)",
    "region": "Deutschland",
    "category": "Karriere",
@@ -5578,7 +5577,7 @@
    "first_seen": "2026-10-19",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "location": "Nußloch, Massengasse 48 (~8 min Bahn / ~8 min Auto ab Walldorf)",
    "region": "Deutschland",
    "category": "Ferienjob",
@@ -5601,7 +5600,7 @@
    "first_seen": "2026-10-19",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "location": "Wiesloch, Schlossstr. 55 (~5 min Bahn / ~7 min Auto ab Walldorf)",
    "region": "Deutschland",
    "category": "Ferienjob",
@@ -5624,7 +5623,7 @@
    "first_seen": "2026-10-19",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "location": "Leimen, Bahnhofstraße 63 (~20 min Bahn mit Umstieg / ~12 min Auto ab Walldorf)",
    "region": "Deutschland",
    "category": "Ferienjob",
@@ -5654,7 +5653,7 @@
    "why": "Kleiner Familienbetrieb (ca. 15 Beschäftigte, Puppenkleidung und Zubehör) in der Zähringerstraße 45 in Schwetzingen. Deine Aufgaben: kommissionieren, Wareneingang sortieren und einlagern, interne Fertigung, einmal pro Woche reinigen und mit dem Transporter/Kleinbus Ware im Umkreis ausliefern und abholen – Kundenkontakt gering, bei den Fahrten höchstens kurze Warenübergaben. Die Anzeige nennt Minijob und Teilzeit mit Einsatz vormittags oder nachmittags, aber keine Wochenstundenzahl; ein Minijob in einem so kleinen Betrieb lässt sich erfahrungsgemäß auf zwei feste Halbtage legen, verbindlich ist das aber nicht aus der Anzeige lesbar. Ehrliche Einschränkungen: es steht kein Stundenlohn drin, die Anzeige ist seit über 30 Tagen online (Beginn ab sofort), und verlangt werden vollständige Unterlagen mit Anschreiben, Lebenslauf und Zeugnissen. Schwetzingen sind rund 20 Autominuten ab Walldorf, mit ÖPNV eher 45 Minuten. Nächster Schritt: auf der BA-Seite die Sicherheitsfrage lösen, Kontaktdaten holen und eine kurze Bewerbung mit zwei Wunschtagen und Frage nach dem Stundenlohn schicken. Hinweis zur Einstufung: Die Anzeige ist konkret und offen, nennt aber keinen Stundenlohn – deshalb führe ich sie bewusst nur als Quelle und nicht als geprüfte Stelle. Frag die Bezahlung vor der Bewerbung ab.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "backup",
    "id": "d25762a0885c",
@@ -5670,7 +5669,7 @@
    "first_seen": "2026-10-19",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "location": "Heidelberg-Wieblingen, Hatschekstraße 8 (~30 min Bahn mit Umstieg / ~20 min Auto ab Walldorf)",
    "region": "Deutschland",
    "category": "Ferienjob",
@@ -5709,7 +5708,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "410",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "posted": "2026-10-15"
   },
   {
@@ -5735,7 +5734,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "posted": "2026-10-22"
   },
   {
@@ -5746,9 +5745,9 @@
    "region": "Deutschland",
    "category": "Ferienjob",
    "type": "Nebenjob",
-   "status": "verified",
+   "status": "dead",
    "score": 44,
-   "tier": "interesting",
+   "tier": "backup",
    "person": "oliver",
    "why": "Die Aufgabe: Regalflächen auffüllen und pflegen, Mindesthaltbarkeitsdaten und Frische kontrollieren, Wareneingänge verbuchen, Regale umbauen, dokumentiert wird über eine App – fester Einsatzort im Tegut-Teo-Markt in Malsch. Kundenkontakt: gering; teo-Märkte sind Selbstbedienungsläden ohne Kasse und ohne Beratung, du räumst ein und berätst niemanden. Stunden und Tage: eine Stundenzahl nennt die Anzeige nicht, aber die Einsätze sind \"möglich an den Tagen Montag bis Samstag\" – die Tage werden also mit dir abgestimmt, und als Minijob landest du bei rund 10 Stunden pro Woche. Das ist mit zwei Tagen gut machbar. Stärkstes Argument: Malsch liegt zehn Autominuten von Walldorf, nach Wiesloch und Nußloch ist das der kürzeste Arbeitsweg im ganzen Bestand. Ehrliche Einschränkung: Kein Lohn in der Anzeige, gewünscht wird Erfahrung im Lebensmitteleinzelhandel (Quereinsteiger ausdrücklich willkommen), und du brauchst ein eigenes Smartphone für die Doku-App. Nächster Schritt: Onlinebewerbung abschicken und in der ersten Mail Stundenlohn, Wochenstunden und zwei Wunschtage nennen.",
    "pay": "kein Betrag in der Anzeige – Minijob, mindestens Mindestlohn 13,90 €/h (2026), Minijob-Grenze 603 €/Monat",
@@ -5760,8 +5759,8 @@
    "first_seen": "2026-10-22",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_code": "410",
+   "link_checked": "2026-11-16",
    "posted": "2026-08-14"
   },
   {
@@ -5786,7 +5785,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "posted": "2026-09-03"
   },
   {
@@ -5801,7 +5800,7 @@
    "score": 62,
    "tier": "must_apply",
    "person": "oliver",
-   "why": "Laerdal entwickelt Simulations- und Trainingstechnik für die Notfallmedizin und schreibt für Sommer 2027 gleich 21 Praktikumsplätze in Stavanger aus. Zwei Bereiche sind für dich gemacht: \"Software Development\" (Web-, Mobile- und KI-Entwicklung in den Teams QCPR Apps oder Laerdal Global Health, ausdrücklich für Studierende der Informatik und Softwaretechnik) und \"Data Insights and Analysis\" (Analytics-Umgebung auf Databricks und Fabric, klassische Analytik plus KI-gestützte Auswertung). Als Skills nennt die Anzeige Python, C#, Power BI – das deckt sich direkt mit deinem Profil. Sprache: Arbeitssprache ist Englisch und Norwegisch, die Anzeige selbst ist komplett englisch und verlangt kein Norwegisch – damit gehört sie zu der Minderheit norwegischer Ausschreibungen, bei der du überhaupt antreten kannst. Dauer: acht Wochen von Juni bis August, also voll in deinen Semesterferien, Wochenstunden spielen hier keine Rolle; du brauchst 6 bis 8 Wochen Verfügbarkeit. Ehrliche Einschränkung: Stavanger liegt weit von deinen Wunschorten Oslo, Trondheim und Tromsø, die Ausschreibung nennt keine Vergütung und keine Unterkunft, und die Auswahl läuft laufend ab Veröffentlichung – wer früh schickt, hat mehr Chancen. Nächster Schritt: bis zum 15.11.2026 über die Laerdal-Karriereseite bewerben, dort den Bereich \"Software Development\" und als Zweitwunsch \"Data Insights and Analysis\" wählen und im Anschreiben konkret Python plus ein eigenes Datenprojekt nennen. Das Praktikum lässt sich grundsätzlich auch mit Erasmus+ Praktikumsförderung kombinieren, wenn du es als Pflicht- oder Freiwilligenpraktikum anrechnest. Am 29.10.2026 erneut geöffnet: lebt, Frist 15.11.2026, Stavanger; Arbeitssprachen Engelsk und Norsk.",
+   "why": "Laerdal entwickelt Simulations- und Trainingstechnik für die Notfallmedizin und schreibt für Sommer 2027 gleich 21 Praktikumsplätze in Stavanger aus. Zwei Bereiche sind für dich gemacht: \"Software Development\" (Web-, Mobile- und KI-Entwicklung in den Teams QCPR Apps oder Laerdal Global Health, ausdrücklich für Studierende der Informatik und Softwaretechnik) und \"Data Insights and Analysis\" (Analytics-Umgebung auf Databricks und Fabric, klassische Analytik plus KI-gestützte Auswertung). Als Skills nennt die Anzeige Python, C#, Power BI – das deckt sich direkt mit deinem Profil. Sprache: Arbeitssprache ist Englisch und Norwegisch, die Anzeige selbst ist komplett englisch und verlangt kein Norwegisch – damit gehört sie zu der Minderheit norwegischer Ausschreibungen, bei der du überhaupt antreten kannst. Dauer: acht Wochen von Juni bis August, also voll in deinen Semesterferien, Wochenstunden spielen hier keine Rolle; du brauchst 6 bis 8 Wochen Verfügbarkeit. Ehrliche Einschränkung: Stavanger liegt weit von deinen Wunschorten Oslo, Trondheim und Tromsø, die Ausschreibung nennt keine Vergütung und keine Unterkunft, und die Auswahl läuft laufend ab Veröffentlichung – wer früh schickt, hat mehr Chancen. Nächster Schritt: bis zum 15.11.2026 über die Laerdal-Karriereseite bewerben, dort den Bereich \"Software Development\" und als Zweitwunsch \"Data Insights and Analysis\" wählen und im Anschreiben konkret Python plus ein eigenes Datenprojekt nennen. Das Praktikum lässt sich grundsätzlich auch mit Erasmus+ Praktikumsförderung kombinieren, wenn du es als Pflicht- oder Freiwilligenpraktikum anrechnest. Am 29.10.2026 erneut geöffnet: lebt, Frist 15.11.2026, Stavanger; Arbeitssprachen Engelsk und Norsk. Die in der Anzeige genannte Bewerbungsfrist (2026-11-15) ist inzwischen abgelaufen – prüfe, ob die Stelle für 2027 neu ausgeschrieben wird, oder frag per Mail nach.",
    "pay": "in der Anzeige nicht genannt – norwegische Sommerpraktika werden üblicherweise bezahlt, Betrag erfragen",
    "skills": [
     "Python",
@@ -5814,8 +5813,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
-   "deadline": "2026-11-15",
+   "link_checked": "2026-11-16",
    "posted": "2026-10-21"
   },
   {
@@ -5844,7 +5842,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "410",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "posted": "2026-10-21"
   },
   {
@@ -5872,7 +5870,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "posted": "2026-10-08"
   },
   {
@@ -5898,7 +5896,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "link_final": "https://www.arbeitsagentur.de/jobsuche/suche?angebotsart=34&was=Python&wo=Walldorf%20(Baden)&umkreis=50&veroeffentlichtseit=28&suchbereich=jobs"
   },
   {
@@ -5924,7 +5922,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "link_final": "https://jobs.siemens.com/de_DE/externaljobs"
   },
   {
@@ -5945,13 +5943,13 @@
     "Teamarbeit"
    ],
    "url": "https://www.stepstone.de/stellenangebote--Lagermitarbeiter-Aushilfe-m-w-d-Speyer-Deutsche-Post-DHL--14591401-inline.html",
-   "link_code": "timeout",
+   "link_code": "fehler",
    "person": "oliver",
    "id": "f212e37fbc4c",
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Studentische Aushilfe Lager – Nacht, Wochenende, Feiertage (m/w/d)",
@@ -5978,7 +5976,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-05",
    "is_new": false,
-   "link_checked": "2026-11-09"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Warenverräumer (w/m/d), Minijob mit 3 Std./Woche am Freitag",
@@ -6004,7 +6002,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-05",
    "is_new": false,
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "posted": "2026-10-23"
   },
   {
@@ -6031,7 +6029,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "posted": "2026-09-28"
   },
   {
@@ -6058,7 +6056,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "posted": "2026-08-23"
   },
   {
@@ -6086,7 +6084,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "posted": "2026-10-25"
   },
   {
@@ -6117,7 +6115,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-05",
    "is_new": false,
-   "link_checked": "2026-11-09"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Research Assistant / HiWi (m/w/d) – wissenschaftliche Software für den Bio-Structure Hub",
@@ -6146,7 +6144,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-05",
    "is_new": false,
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "posted": "2025-10-20"
   },
   {
@@ -6177,7 +6175,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Bewerbungsformular für Bachelorarbeit, Mini-Forschungsprojekt oder Praktikum am MPIA",
@@ -6207,7 +6205,7 @@
    "first_seen": "2026-09-08",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Student Assistant (HiWi) – Software und Linux-Administration, Molecular and Cellular Modeling",
@@ -6236,7 +6234,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-05",
    "is_new": false,
-   "link_checked": "2026-11-09"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Working Student (f/m/d) Data Engineer AI Solutions",
@@ -6266,7 +6264,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-05",
    "is_new": false,
-   "link_checked": "2026-11-09"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Wissenschaftliche Hilfskräfte (w/m/d) im Servicebereich Future IT – Research & Education (FIRE)",
@@ -6297,7 +6295,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-05",
    "is_new": false,
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "posted": "2025-07-17"
   },
   {
@@ -6326,7 +6324,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-05",
    "is_new": false,
-   "link_checked": "2026-11-09"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Working Student AI (m/f/d) – 100 Prozent remote, 10 bis 20 Std./Woche",
@@ -6356,7 +6354,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-05",
    "is_new": false,
-   "link_checked": "2026-11-09"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Masterprojekte am Rosseland Centre for Solar Physics (ALMA-Daten, Simulationen, Post-Processing)",
@@ -6386,7 +6384,7 @@
    "first_seen": "2026-09-08",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Placement Students – Praktikum, Projekt- oder Abschlussarbeit an der NTNU (ganzjährig)",
@@ -6415,7 +6413,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "link_final": "https://www.ntnu.edu/studies/placement"
   },
   {
@@ -6445,7 +6443,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "link_final": "https://www.uio.no/studier/emner/matnat/astro/AST3220/v24/beskjeder/sommerjobber-pa-ita!-.html"
   },
   {
@@ -6475,7 +6473,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "AGF-223 Remote Sensing and Space Instrumentation (15 ECTS) – Bachelorkurs für Gaststudierende",
@@ -6503,7 +6501,7 @@
    "first_seen": "2026-10-12",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "link_final": "https://www.unis.no/courses/agf-223-upper-atmospheric-and-space-physics-observational-techniques-and-instrumentation/"
   },
   {
@@ -6532,7 +6530,7 @@
    "first_seen": "2026-10-12",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Project work for exchange bachelor students (IDIG3001, 22,5 ECTS)",
@@ -6561,7 +6559,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "International Summer School 2027 – Bewerbung und Stipendium",
@@ -6589,7 +6587,7 @@
    "first_seen": "2026-10-12",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "IAESTE Fachpraktikum im Ausland – Vorbewerbung für die Vermittlungsrunde 2027",
@@ -6618,7 +6616,7 @@
    "first_seen": "2026-10-15",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "link_final": "https://www.uni-heidelberg.de/en/study/international-studies/study-abroad/internship-abroad/iaeste"
   },
   {
@@ -6648,7 +6646,7 @@
    "first_seen": "2026-08-28",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Norwegisch I – Sprachkurs im Studium Generale (online, abends)",
@@ -6673,7 +6671,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "link_final": "https://www.studiumgenerale.uni-mannheim.de/en/index.php/sprachkurse/"
   },
   {
@@ -6701,7 +6699,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "410",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "posted": "2026-09-04"
   },
   {
@@ -6728,7 +6726,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "posted": "2026-10-12"
   },
   {
@@ -6755,7 +6753,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "posted": "2026-10-06"
   },
   {
@@ -6783,7 +6781,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "itdagene Jobbdatabase – norwegische Studenten- und Sommerstellen in der IT",
@@ -6809,7 +6807,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Tchibo Regalbetreuung / Warenpräsentation (m/w/d) – Minijob, Mo + Do",
@@ -6831,7 +6829,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "410",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "posted": "2026-10-24"
   },
   {
@@ -6854,7 +6852,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "posted": "2026-10-26"
   },
   {
@@ -6877,7 +6875,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "410",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "posted": "2026-10-21"
   },
   {
@@ -6903,7 +6901,7 @@
    "first_seen": "2026-10-27",
    "last_seen": "2026-11-05",
    "is_new": false,
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "link_code": "200",
    "posted": "2025-09-02"
   },
@@ -6931,7 +6929,7 @@
    "first_seen": "2026-10-27",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "link_code": "200"
   },
   {
@@ -6953,7 +6951,7 @@
    "first_seen": "2026-10-27",
    "last_seen": "2026-11-05",
    "is_new": false,
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "link_code": "410",
    "posted": "2026-10-21"
   },
@@ -6981,7 +6979,7 @@
    "first_seen": "2026-10-27",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "link_code": "200"
   },
   {
@@ -7009,7 +7007,7 @@
    "first_seen": "2026-10-29",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "20eac37c03d0",
    "link_code": "200",
    "posted": "2026-06-11"
@@ -7032,11 +7030,11 @@
    "first_seen": "2026-10-29",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "deadline": "2026-12-25",
    "id": "26ac066b4ed2",
    "link_code": "200",
-   "posted": "2026-11-05"
+   "posted": "2026-11-12"
   },
   {
    "title": "Pharmalagerhelfer (m/w/d) Wiesloch – 17,00 €/h",
@@ -7056,11 +7054,11 @@
    "first_seen": "2026-10-29",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "deadline": "2026-12-26",
    "id": "761a059a2c24",
    "link_code": "200",
-   "posted": "2026-11-07"
+   "posted": "2026-11-14"
   },
   {
    "title": "AI-Trainer / Datenannotation remote (Prompts, Rubrics, Bewertung)",
@@ -7082,7 +7080,7 @@
    "first_seen": "2026-10-29",
    "last_seen": "2026-11-12",
    "is_new": false,
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "f1804761280f",
    "link_code": "200"
   },
@@ -7107,7 +7105,7 @@
    "tier": "interesting",
    "id": "9962ace1d679",
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Gassi- und Hundebetreuungs-Gesuche rund um Walldorf (Tierio)",
@@ -7117,17 +7115,17 @@
    "category": "Ferienjob",
    "type": "Nebenjob",
    "status": "program",
-   "score": 32,
+   "score": 30,
    "pay": "verhandelbar, konkrete Gesuche aktuell 6–14 €/h",
    "skills": [
     "Zuverlässigkeit",
     "Umgang mit Hunden"
    ],
    "url": "https://tierio.de/de/gassi-gehen-job/bw/nussloch",
-   "why": "Tierio vermittelt Gassi-Runden und Tiersitting an Privatleute in deiner direkten Nachbarschaft – Nußloch, Sandhausen, Dielheim, Wiesloch und Walldorf sind alle unter 15 Autominuten entfernt, und Kontakt hast du nur zum Halter, nicht zu Kundschaft. Stunden und Tage legst du selbst fest, damit passt es immer zu 10–16 Std. an maximal 2 Tagen, in den Semesterferien auch mehr. Ehrlicher Stand aus diesem Lauf (12.11.2026): Ich habe die Seiten für Walldorf und Nußloch im Browser geöffnet – sie enthalten aktuell nur Ratgebertext und keine konkreten Gesuche mehr; ein früher gefundenes Einzelgesuch (Neckargemünd) liefert inzwischen HTTP 410. Die echten Gesuche stehen erst nach kostenloser Registrierung ab 18 Jahren zur Verfügung. Gassigehen bei Privatleuten ist eine selbstständige Tätigkeit und kein Minijob – Gewerbe und Haftpflicht vorher klären. Nächster Schritt: Profil mit Foto und freien Zeiten anlegen, dann auf Gesuche ab 12 €/h in Walldorf und Wiesloch bewerben.",
+   "why": "Tierio ist eine Vermittlungsplattform: Du legst ein Profil als Gassigeher an und Hundehalter melden sich bei dir. In diesem Lauf (16.11.) habe ich die Seiten für Walldorf und Nußloch erneut geöffnet – öffentlich sichtbar sind dort nur die Informations- und Ratgebertexte, die konkreten Gesuche aus den Nachbarorten erscheinen erst nach kostenloser Registrierung. Die früher hier genannten Gesuche (u. a. Sandhausen, Dielheim, Oftersheim) kann ich deshalb heute nicht mehr bestätigen – leg ein Profil an und schau selbst im eingeloggten Bereich. Stunden und Tage legst du komplett selbst fest, das passt also immer in 10–16 h an zwei Tagen. Wichtig: Gassigehen bei Privatleuten ist eine selbstständige Tätigkeit und kein Minijob – du stellst Rechnungen und klärst die Haftpflicht vorher ab. Nächster Schritt: Profil anlegen, Verfügbarkeit eintragen und 14–15 €/Stunde als Preis nennen.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "backup",
    "id": "e4a382df6af1",
@@ -7142,7 +7140,7 @@
    "category": "Ferienjob",
    "type": "Nebenjob",
    "status": "program",
-   "score": 32,
+   "score": 30,
    "pay": "ab 10–20 € pro Einsatz (Preise der Sitter in deiner Nähe)",
    "skills": [
     "Zuverlässigkeit",
@@ -7150,10 +7148,10 @@
     "Organisation"
    ],
    "url": "https://www.pawshake.de/gassi-gehen/walldorf-bw",
-   "why": "Du legst ein Sitter-Profil an, setzt deinen Preis selbst und gehst dann für private Halter mit deren Hund spazieren – Pawshake gibt mindestens 30-minütige Spaziergänge als Format vor, Buchung und Bezahlung laufen über die Plattform, und der einzige Mensch, mit dem du zu tun hast, ist der Halter bei der Übergabe. Beim Abruf am 05.11.2026 zeigte die Walldorf-Seite kein offenes Gesuch, sondern den Markt um dich herum: Selina in Wiesloch ab 15 €, Lia in Nußloch ab 20 €, Martha ab 20 €, Sushmitha ab 18,89 €, daneben drei Profile ab 10 € in Wiesloch und Umgebung – realistisch liegt dein Satz also eher bei 15–20 € pro Spaziergang, die 10-Euro-Profile solltest du preislich nicht unterbieten. Stunden sind nicht vorgegeben, du nimmst nur Anfragen an, die in deine 10–16 Std./Woche passen, und zwei Nachmittage mit je zwei Hunden sind gut machbar. Wichtig: Gassigehen für Privatleute ist eine selbstständige Tätigkeit und kein Minijob – du musst die Einnahmen selbst versteuern und je nach Umfang ein Kleingewerbe anmelden. Nächster Schritt: über den Link Werde Tiersitter bewerben, Profilfoto plus Erfahrungstext hochladen und die Freigabe durch Pawshake abwarten.",
+   "why": "Pawshake funktioniert umgekehrt wie eine Jobbörse: Du legst ein Sitterprofil mit eigenem Preis an, Halter buchen und zahlen über die Plattform. Am 16.11. geprüft: Für Walldorf stehen sechs Sitter im Umkreis von rund 6 km mit Preisen ab 10 € bis 20 € pro Gassi-Einsatz – das ist das realistische Preisniveau hier, die Konkurrenz ist also überschaubar. Konkrete Halter-Gesuche sind öffentlich nicht einsehbar, du wirst gefunden statt dich zu bewerben. Zeiten bestimmst du selbst, damit immer mit 10–16 h an maximal zwei Tagen vereinbar, Kundenkontakt nur kurz bei Übergabe. Nächster Schritt: Profil mit 15 € pro Einsatz anlegen und Walldorf, Wiesloch und Nußloch als Einsatzgebiet eintragen; auch hier gilt: selbstständige Tätigkeit, kein Minijob.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "backup",
    "id": "acc85121b941",
@@ -7184,7 +7182,7 @@
    "last_seen": "2026-11-05",
    "is_new": false,
    "link_code": "403",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "id": "06d17e805dc7",
    "tier": "backup",
    "link_final": "https://jobs.sap.com/en/jobs/"
@@ -7209,7 +7207,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "id": "bd9e6a3c2c60",
    "tier": "interesting",
    "posted": "2026-10-26"
@@ -7235,7 +7233,7 @@
    "why": "Du arbeitest acht Wochen (15. Juni bis 6. August 2027) in einem festen Entwicklungsteam im Cisco-Entwicklungszentrum Lysaker bei Oslo an einem echten Projekt; frühere Praktikumsthemen waren Raum-Analytik aus Sensordaten, Deep-Learning-Rauschunterdrückung, Tiefenschätzung für Meetingräume und Threat Detection mit Falco auf Kubernetes – also genau Python-, ML- und Linux-Arbeit. Wichtig für dich: Die Anzeige verlangt ausdrücklich nur 'Currently enrolled in a Bachelor's or Master's degree program' in Informatik, Elektrotechnik oder nah verwandt und nennt KEINE Norwegisch-Anforderung – die Anzeige selbst ist komplett auf Englisch, Arbeitssprache ist Englisch. Stundenzahl pro Woche nennt die Anzeige nicht, es ist Vollzeit in den Semesterferien (Hybrid, 3 Bürotage pro Woche), damit kollidiert es nicht mit deiner 10–16-Stunden-Regel in der Vorlesungszeit. Ehrliche Einschränkung: Die Bewerbung läuft 'løpende' (fortlaufend, keine Frist genannt), Cisco gibt ausdrücklich KEINE Visa- oder Umzugsunterstützung, und Anschreiben, CV sowie Notenauszug musst du hochladen, sonst wird nicht geprüft. Nächster Schritt: direkt über careers.cisco.com (Job 2024366, Lysaker Norway) bewerben und das Praktikum mit einer Erasmus+-Praktikumsförderung kombinieren – das deckt Flug und Miete in Oslo mit ab.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "must_apply",
    "id": "507a653afc40",
@@ -7263,7 +7261,7 @@
    "why": "Du baust und pflegst Datenpipelines und ETL-Prozesse in BigQuery und Google Cloud, mit dbt/Dataform, SQL und Python, und unterstützt ML-Modelle für Ladesäulen-Auslastung, Energie-Lastprognosen und Geodaten-Analysen – das ist handfeste Datenarbeit, mit der du dein NumPy-/Python-Profil Richtung Data Engineering erweitern kannst. Sprachlich passt es: Die Anzeige führt ausdrücklich 'Arbeidsspråk Engelsk' (Arbeitssprache Englisch) und nennt Norwegisch an keiner Stelle als Voraussetzung. Die Anzeige nennt keine Stunden pro Woche, sondern 'Trainee, heltid 100%' (Vollzeit) – in der Vorlesungszeit mit deinen 10–16 Stunden an maximal 2 Tagen also nicht machbar, dafür erlaubt die Anzeige ausdrücklich teilweise Homeoffice und remote, weshalb ein Semesterferien-Block oder eine reduzierte Absprache realistisch ist. Ehrliche Einschränkung: Es gibt keine Frist ('Søk snarest mulig'), kein Bildungsniveau und kein Gehalt in der Anzeige, und sie wurde zuletzt am 16.09.2026 geändert – frag also zuerst, ob sie noch offen ist und ob Bachelor-Studierende in Frage kommen. Nächster Schritt: über den Bewerbungslink auf arbeidsplassen.nav.no eine kurze englische Mail mit CV und GitHub schicken und gleich fragen, ob Teilzeit/remote und eine Erasmus+-Praktikumsförderung möglich sind.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "must_apply",
    "id": "d82321e01cca",
@@ -7290,7 +7288,7 @@
    "why": "Du entwickelst KI-gestützte Anwendungen mit, automatisierst Geschäftsprozesse und baust und testest Lösungen auf Basis großer Sprachmodelle – gearbeitet wird laut Anzeige mit Python, APIs und Cloud-Anwendungen, Vorerfahrung ist hilfreich, aber keine Bedingung. Für dich ist das ein solider Einstieg, um LLM- und API-Arbeit ins CV zu bekommen, auch wenn der Arbeitgeber eine Medien-/Zustellgruppe ist und kein Forschungslabor. Die Anzeige nennt „bis zu 20 Std./Woche\" als Obergrenze, Teilzeit vormittags oder nachmittags und ausdrücklich „flexibel um die Vorlesungszeiten\" – damit sind deine 10–16 Std. an zwei Tagen gut darstellbar, Homeoffice ist möglich; feste Tage nennt die Anzeige nicht. Ehrliche Einschränkungen: die Stelle ist auf 12 Monate befristet, es wird gutes Deutsch verlangt, und einen Stundenlohn nennt die Anzeige nicht – den musst du selbst erfragen. Nächster Schritt: über das Online-Formular der Anzeige bewerben und im Erstgespräch Stundenlohn und die 10–16-Stunden-Variante festklopfen (Kontakt laut Anzeige: Aniko Molnar-Szabo, 0621 392-1108).",
    "person": "oliver",
    "link_code": "410",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-05",
    "tier": "backup",
    "id": "e8a286425387",
@@ -7319,7 +7317,7 @@
    "why": "Du unterstützt das Analytics-Team der BASF-Inhouse-Beratung beim Aufbau datengetriebener und KI-gestützter Lösungen, führst eigene Analysen durch und entwickelst Tools und kleine Anwendungen – gefordert sind gute Python-Kenntnisse, idealerweise Power BI oder Dash und Streamlit sowie Interesse an großen Sprachmodellen. Fließendes Englisch ist Arbeitsvoraussetzung, Deutsch nur ein Plus: das ist gutes Training für deinen geplanten Wechsel nach Norwegen, und ein BASF-Praktikum ist im Lebenslauf ein starkes Signal. Wichtige Einschränkung zur Arbeitszeit: die Anzeige nennt ausdrücklich Vollzeit über 3 bis 6 Monate mit Start ab Januar 2027 – das lässt sich nicht nebenher in der Vorlesungszeit machen. Sinnvoll ist es nur, wenn du die kurze Variante genau in die Semesterferien (Februar bis Mitte April) legst oder ein Urlaubssemester einschiebst; bei 6 Monaten wäre ein Urlaubssemester zwingend. Eine Praktikumsvergütung wird erwähnt, aber kein Betrag genannt, und eine Bewerbungsfrist steht nicht in der Anzeige. Nächster Schritt: direkt bei Annika Höhn (Talent Acquisition, Kontakt in der Anzeige) nachfragen, ob ein 3-Monats-Praktikum ab Februar 2027 möglich ist, und dein stärkstes Python-/NumPy-Projekt als Arbeitsprobe mitschicken.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "interesting",
    "id": "5452302d175e",
@@ -7346,7 +7344,7 @@
    "why": "Du suchst mit der Geschäftsführung Stellen, an denen KI und Automatisierung interne Prozesse verbessern, setzt das selbst um, baust Dashboards und KPI-Cockpits und entwickelst standardisierte KI-Angebote für Kunden rund um Copilot, ChatGPT, Claude und Automatisierungsplattformen. Attraktiv ist vor allem das Geld: die Anzeige nennt konkret 15–20 €/h plus erfolgsabhängige Boni – damit verdienst du mit 10–16 Std./Woche ordentlich, und die Anzeige verspricht ausdrücklich flexible, ans Semester angepasste Arbeitszeiten sowie hybrides Arbeiten. Eine konkrete Stundenzahl oder feste Präsenztage nennt die Anzeige nicht, du kannst die 2-Tage-Regel also im Gespräch selbst setzen. Ehrliche Einschränkungen: das ist ein IT-Dienstleister, die Arbeit ist eher Tool- und Beratungsarbeit als Python, Simulation oder wissenschaftliches Rechnen – fachlich bringt das dich für Norwegen kaum weiter. Außerdem liegt Frankenthal am äußersten Rand deiner Pendelregion (Bahn über Mannheim rund eine Stunde), und sehr gutes Deutsch wird verlangt. Nächster Schritt: Lebenslauf plus wenige Sätze zu einem selbst gebauten Automatisierungs- oder KI-Projekt schicken – genau das fordert die Anzeige explizit ein.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "backup",
    "id": "4b7bbb085c91",
@@ -7373,7 +7371,7 @@
    "why": "Du dokumentierst und analysierst Kundenservice-Prozesse, baust Präsentationen und Demo-Szenarien für Kundenworkshops und recherchierst zu SAP, Salesforce und ServiceNow – fachlich ist das klar Beratung und kein Python-, Daten- oder Simulationsjob, taucht hier also nur auf, weil kaum etwas Besseres direkt vor der Haustür liegt. Der große Vorteil: die Firma sitzt in der Altrottstraße in Walldorf, du hast praktisch keine Fahrzeit, und die Anzeige nennt Remote-Optionen und flexible Arbeitszeiten. Beim Stundenumfang musst du vorsichtig sein: die Anzeige ist widersprüchlich und führt die Werkstudentenstelle als „Vollzeit, unbefristet\", ohne irgendeine Wochenstundenzahl oder Anzahl Präsenztage zu nennen – das ist nicht automatisch ein Ausschluss, aber du musst 10–16 Std. an maximal 2 Tagen vor der Bewerbung klären. Eine Vergütung wird nur als „attraktiv\" beschrieben, ohne Betrag, eine Frist nennt die Anzeige nicht (veröffentlicht 3 Tage vor dem 05.11.2026). Nächster Schritt: über das Online-Formular Lebenslauf und Immatrikulationsbescheinigung einreichen und im Anschreiben direkt schreiben, dass du 10–16 Std. an zwei festen Tagen anbieten kannst.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "backup",
    "id": "341357a518a4",
@@ -7398,7 +7396,7 @@
    "why": "Das ist das offizielle Hochschul-Jobportal für Mannheim – dort landen Werkstudenten-, Praktikums- und HiWi-Anzeigen, die in Mannheim und Ludwigshafen sitzen und sich bewusst an Studierende mit 10–16 Std./Woche richten, also genau dein Zeitprofil. Ehrliche Einschränkung: die eigentliche Jobliste lädt ausschließlich per JavaScript nach; beim Abruf war nur der redaktionelle Begleittext sichtbar, und die gefilterten Listenseiten (/mannheim/jobboerse, Filter Werkstudent/IT) sowie einzelne Anzeigenseiten liefern beim Abruf einen Client-Fehler (403). Deshalb nur „source\" und kein verifizierter Treffer – ich konnte von außen keine konkrete Anzeige öffnen. Stundenzahl und Präsenztage stehen daher hier nicht fest, die musst du pro Anzeige selbst prüfen. Nächster Schritt: die Seite im Browser öffnen, Kategorie „IT/EDV\" und Art „Werkstudent\" setzen und einen E-Mail-Jobalarm einrichten, damit du neue Anzeigen nicht erst Wochen später siehst.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "backup",
    "id": "eb4c624b3d34",
@@ -7420,7 +7418,7 @@
    "why": "Du legst Werkstücke in Produktionsmaschinen ein und entnimmst sie wieder, bedienst die Maschinen nach Einarbeitung, prüfst fertige Teile mit einfachen Messmitteln, bohrst an konventionellen Maschinen und montierst einfache Bauteile – reine Produktionsarbeit, Kundenkontakt gleich null, du arbeitest nur mit Kolleg:innen. Die Anzeige nennt Minijob und Teilzeit am Nachmittag/Abend mit Spätschicht-Bereitschaft und sagt ausdrücklich, dass die Arbeitstage individuell abgesprochen werden; eine Wochenstundenzahl steht nicht drin, aber Minijob plus freie Tagesabsprache lässt sich sehr gut auf 10–16 Std. an zwei Tagen legen. Bezahlt werden 13,90 €/h, also genau der gesetzliche Mindestlohn 2026; die Stelle ist auf 12 Monate befristet und beginnt ab sofort. Ort ist In den Weinäckern 8 in Wiesloch, also quasi vor der Haustür – mit dem Auto rund 8 Minuten, mit Bus/Bahn gut 20 Minuten ab Walldorf. Ehrliche Einschränkung: die Arbeitgeber-Kontaktdaten sind auf der BA-Seite ausgeblendet und werden erst nach Lösen der Sicherheitsfrage sichtbar. Nächster Schritt: Anzeige öffnen, Sicherheitsfrage lösen, Kontaktdaten holen und kurz anrufen, dass du zwei feste Spätschicht-Nachmittage pro Woche übernehmen kannst.",
    "person": "oliver",
    "link_code": "410",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-05",
    "tier": "backup",
    "id": "7036ad7ca581",
@@ -7443,7 +7441,7 @@
    "why": "Echter Ferienjob im Lager direkt in Walldorf: Ware kommissionieren, Verkaufsregale auffüllen und weitere Logistiktätigkeiten – Kundenkontakt praktisch keiner, du bist im Warenbereich und nicht im Verkauf (die Parallelanzeigen für Kasse und Kundenservice lass bewusst liegen). Am 09.11.2026 habe ich die Originalanzeige auf jobs.ikea.com nachgeprüft, dort steht der Zeitraum jetzt exakt drin: befristet vom 22.12.2026 bis 09.01.2027, Vollzeit mit durchschnittlich 37,5 Std./Woche an fünf Tagen von Montag bis Samstag, in Früh-, Mittel- und Spätschicht; bewerben dürfen sich Studierende und Schüler ab 16 Jahren, Logistikerfahrung ist nicht nötig. Das ist also ein reiner Semesterferien-Job und passt bewusst nicht zu 10–16 Std. an zwei Tagen in der Vorlesungszeit – für die Weihnachtspause ist er dafür ideal, weil du in gut zwei Wochen viel verdienst und der Weg nur rund 5 Autominuten beträgt. Ehrliche Einschränkung: Die Anzeige nennt weiterhin keinen Stundenlohn, nur 15 % Personalrabatt und vergünstigtes Essen – deshalb bleibt der Eintrag Quelle und nicht geprüfte Stelle. Nächster Schritt: direkt über jobs.ikea.com/de/stellenbeschreibung/walldorf/ferienjob-logistik-vollzeit/24107/102764294128 bewerben, Fragen zur Bezahlung vorab an bewerberservice@ikea.com.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "interesting",
    "id": "c379b9922d8a",
@@ -7466,7 +7464,7 @@
    "why": "Du reinigst Büro- und Gewerberäume, Eingangsbereich, Flure und Treppenhäuser – Gebäudereinigung ohne jeden Kundenkontakt, du bist allein oder im kleinen Team unterwegs. Die Anzeige sagt wörtlich, dass der Einsatz ein- bis zweimal pro Woche auf Abruf erfolgt, vormittags oder nachmittags; eine Wochenstundenzahl steht nicht drin, aber genau dieses Muster ist das, was du suchst: maximal zwei Arbeitstage, Rest frei für die Uni. Ehrliche Einschränkung: die Anzeige nennt keinen Stundenlohn, sondern nur 'pünktliche Lohnzahlung nach Tariflohn' – der Gebäudereiniger-Tarif liegt über dem gesetzlichen Mindestlohn von 13,90 €/h 2026, aber den konkreten Betrag musst du erfragen. Reilingen ist rund 15 Autominuten ab Walldorf; mit ÖPNV wird es mit Umstieg eher 40 Minuten, mit dem Auto passt es bequem. Nächster Schritt: über den 'Jetzt bewerben'-Button bewerben (laut Seite ohne Anschreiben und Registrierung, ca. 2 Minuten) und im ersten Telefonat Stundenlohn und die zwei festen Wochentage klären. Hinweis zur Einstufung: Die Anzeige ist konkret und offen, nennt aber keinen Stundenlohn – deshalb führe ich sie bewusst nur als Quelle und nicht als geprüfte Stelle. Frag die Bezahlung vor der Bewerbung ab.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "interesting",
    "id": "fc3a278bce5e",
@@ -7489,7 +7487,7 @@
    "why": "Reiner Auf- und Abbau: Tische, Stühle und Veranstaltungsmobiliar stellen, Räume nach Bestuhlungsplan einrichten, umbauen, Mobiliar transportieren und hinterher aufräumen – Messe-/Veranstaltungsaufbau ohne Gästekontakt, du bist vor und nach der Veranstaltung da. Bezahlt werden 15,00 €/h auf Minijob-Basis, also klar über dem Mindestlohn 2026 (13,90 €/h). Wochenstunden nennt die Anzeige nicht, die Einsatzplanung läuft flexibel nach Veranstaltungskalender, auch abends und am Wochenende – das passt gut zu 10–16 Std. an maximal zwei Tagen, weil du einzelne ganze Einsätze übernimmst statt feste Wochentage. Ehrliche Einschränkung: Käfertal liegt im Mannheimer Norden, mit ÖPNV (S-Bahn bis Mannheim Hbf, dann Straßenbahn) bist du eher 55 Minuten unterwegs, mit dem Auto rund 30 – mit Auto also im Rahmen, ohne Auto grenzwertig, und Abendeinsätze brauchen eine Rückfahrtplanung. Nächster Schritt: auf der BA-Seite die Sicherheitsfrage lösen, um die Kontaktdaten zu bekommen, und direkt nach dem Einsatzrhythmus der nächsten Monate fragen.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "interesting",
    "id": "3e49cf90e356",
@@ -7512,7 +7510,7 @@
    "why": "Du be- und entlädst, lagerst Dämmstoffe ein, organisierst Ware und Material, fährst mit dem Transporter Lieferungen und übernimmst gelegentlich kleine Büro- und Organisationsaufgaben – Lager und Auslieferung ohne Verkaufsgespräch, Kundenkontakt höchstens kurz bei der Warenübergabe. Der Betrieb sitzt in der Max-Planck-Straße 7 in 69190 Walldorf, also direkt bei dir: rund 5 Autominuten, zu Fuß oder mit dem Rad ebenfalls machbar, kein Pendeln. Die Anzeige nennt Montag bis Freitag mit flexibler Lage zwischen 7:00 und 18:00 Uhr und sagt ausdrücklich, dass auch eine Aushilfsstelle am Vormittag möglich ist; eine Wochenstundenzahl steht nicht drin. Ehrliche Einschränkung: die Anzeige nennt nur 'gute Bezahlung' ohne Betrag, und der Mo–Fr-Rahmen passt erst dann zu deinen maximal zwei Tagen, wenn du das vorab fest verabredest – genau das ist dein Verhandlungspunkt. Voraussetzung ist Führerschein Klasse B, Anhänger- und Staplerschein werden sogar gefördert. Nächster Schritt: unter 06222 9484090 anrufen oder an info@bauer-isolierbaustoffe.de schreiben und zwei feste Vormittage plus Stundenlohn abklopfen. Hinweis zur Einstufung: Die Anzeige ist konkret und offen, nennt aber keinen Stundenlohn – deshalb führe ich sie bewusst nur als Quelle und nicht als geprüfte Stelle. Frag die Bezahlung vor der Bewerbung ab.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "interesting",
    "id": "a89946c55363",
@@ -7534,7 +7532,7 @@
    "why": "Aufgaben sind Wareneingang und Einlagerung, Kommissionieren und Verpacken von Sportartikeln, Termin-Kontrolle der Aufträge und Mithilfe bei der laufenden Inventur – klassische Lagerarbeit, Kundenkontakt gleich null. Die Anzeige nennt 15,33 €/h, also deutlich über dem gesetzlichen Mindestlohn 2026 von 13,90 €/h, und ausdrücklich Vollzeit ODER Teilzeit im Zwei-Schicht-System, meist Montag bis Freitag; eine Wochenstundenzahl steht nicht drin. Ehrliche Einschränkung: ein Zwei-Schicht-Modell Mo–Fr zielt eher auf 3+ Tage – für die Vorlesungszeit musst du Teilzeit an zwei festen Tagen aushandeln, als Vollzeit-Ferienjob in den Semesterferien passt die Stelle dagegen sofort. Es handelt sich um Arbeitnehmerüberlassung, der Einsatzbetrieb wird in der Anzeige nicht genannt. Schwetzingen sind rund 20 Autominuten ab Walldorf, mit ÖPNV über Mannheim oder Heidelberg eher 45 Minuten. Nächster Schritt: direkt über die Anzeige bewerben und im Erstgespräch sagen, dass du als Student zwei Tage pro Woche im Semester und Vollzeit in den Ferien kannst.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "backup",
    "id": "23954ac76b60",
@@ -7557,7 +7555,7 @@
    "why": "Das ist Garten- und Landschaftspflege im Freien: Pflege und Instandhaltung der Golfanlage, Rasenmähen mit Großflächenmähern, Mithilfe an der Bewässerung, Gehölzschnitt im Herbst und Winter, Düngen, Aerifizieren, Vertikutieren und Besanden sowie eigenständige Projektarbeit – Kundenkontakt praktisch keiner, du arbeitest früh und abseits der Spielbetrieb-Hauptzeiten. Die Anzeige nennt Teilzeit, keine feste Wochenstundenzahl, und erwartet Wochenendarbeit von etwa 1–4 Stunden pro Wochenende; genau dieses Muster lässt sich auf 10–16 Std. an einem Wochentag plus Samstag legen. Ehrliche Einschränkung: ein konkreter Stundenlohn fehlt, es steht nur 'übertarifliche Bezahlung' plus Überstundenausgleich und Zuschläge, und der Betrieb erwartet Kenntnisse aus Greenkeeping, Gartenbau oder Landwirtschaft sowie Führerschein Klasse B – als fachfremder Student musst du dich hier als zuverlässige Hilfskraft anbieten. Die Anlage liegt am Hohenhardter Hof bei Wiesloch, mit dem Auto rund 12 Minuten, mit ÖPNV wegen Außenlage eher 45 Minuten. Nächster Schritt: unter 06222 788110 anrufen oder an info@golf-hohenhardt.de mailen und fragen, ob eine Platzarbeiter-Stelle für zwei Tage pro Woche frei ist. Hinweis zur Einstufung: Die Anzeige ist konkret und offen, nennt aber keinen Stundenlohn – deshalb führe ich sie bewusst nur als Quelle und nicht als geprüfte Stelle. Frag die Bezahlung vor der Bewerbung ab.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "backup",
    "id": "6b54740fe257",
@@ -7571,15 +7569,15 @@
    "region": "Deutschland",
    "category": "Ferienjob",
    "type": "Nebenjob",
-   "status": "verified",
+   "status": "dead",
    "score": 31,
    "pay": "15,00 €/h (laut Anzeige übertariflicher Mindesteinstiegslohn)",
    "skills": [],
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-273195031126-S",
    "why": "Du platzierst angelieferte Ware im Regal und füllst auf, wenn etwas fehlt – mehr nicht, und das zwischen 6:00 und 9:00 Uhr, also vor Ladenöffnung und damit praktisch ohne Kundenkontakt. Die Anzeige ist konkret: 4 Std. pro Woche an Montag, Mittwoch oder Freitag, Einsatzzeiten werden mit dem Markt abgesprochen, Standort ist Gottlieb-Daimler-Straße 9 in 69207 Sandhausen, rund 12 Autominuten bzw. etwa 30 Minuten mit Bus ab Walldorf. Ehrliche Einschränkung: 4 Std./Woche liegen deutlich unter deinen angestrebten 10–16 Std., das ist also nur ein Zusatz- oder Einstiegsjob oder etwas, das du mit einem zweiten Minijob kombinierst – dafür kollidiert es wegen der Frühschicht mit keiner Vorlesung. Einen Stundenlohn für genau diese Stelle nennt die Anzeige nicht, dm verspricht allgemein einen übertariflichen Mindesteinstiegslohn von 15 € pro Stunde. Nächster Schritt: Sicherheitsfrage auf der BA-Seite lösen, Marktkontakt holen und fragen, ob zwei Frühschichten statt einer möglich sind.",
    "person": "oliver",
-   "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_code": "410",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "backup",
    "id": "d413632efabd",
@@ -7607,7 +7605,7 @@
    "why": "Du bewertest in kurzen Einzelaufgaben, wie gut Suchergebnisse zu Apps, Spielen, Streaming, Musik und Podcasts passen – reine Schreibtischarbeit nach Projektrichtlinien, praktisch null Kundenkontakt, nur Support per E-Mail. Die Anzeige nennt 18 $/h (ca. 15–16 €/h) und ausdrücklich freie Zeiteinteilung bei einem langlaufenden Projekt; Stunden pro Woche werden nicht genannt, gewünscht ist aber regelmäßiges Arbeiten – damit kannst du die 10–16 Std./Woche an deinen zwei freien Tagen oder abends problemlos abbilden. Voraussetzungen: Wohnsitz in Deutschland, Deutsch als Sprache, Laptop mit Chrome plus ein iOS-Gerät mit gültiger Apple-ID – das iOS-Gerät ist die echte Hürde, ohne iPhone oder iPad kommst du hier nicht rein. Du arbeitest als selbstständiger Contractor, also kein Minijob, sondern eigene Steuererklärung. Nächster Schritt: über die Lever-Seite bewerben, danach kommt die Kontoeinrichtung bei CrowdGen per E-Mail und ein Sprachquiz.",
    "person": "oliver",
    "link_code": "404",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-05",
    "tier": "backup",
    "id": "78f8e76c1ded",
@@ -7634,7 +7632,7 @@
    "why": "CrowdGen ist die Contributor-Plattform von Appen und sortiert die Projekte nach Fachdomänen – eine davon ist Software Engineering, wo du KI-Ausgaben zu Code bewertest, annotierst, verbesserst und eigene Aufgaben samt Referenzlösung schreibst. Genau dafür sind dein Python und C++ der Hebel, und Kundenkontakt gibt es keinen: du arbeitest allein in einem Tool. Die Plattform nennt für die Software-Domain Sätze bis 150 $/h und schreibt, dass der Satz vor Projektstart feststeht und sich nach Ort und Skills richtet – sei realistisch, Spitzensätze gehen an Leute mit Berufserfahrung, als Bachelor-Student landest du eher am unteren Ende. Stunden sind nicht vorgegeben, du wählst Projekte und Tempo selbst, das passt also immer zu 10–16 Std./Woche. Ehrliche Einschränkung: länderspezifische Angaben zu Deutschland macht die Seite nicht, und nach der Anmeldung steht pro Projekt ein Qualifizierungstest. Nächster Schritt: Profil auf app.crowdgen.com anlegen, Verifizierung abwarten und dich auf Software-Projekte qualifizieren.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "backup",
    "id": "79e671cb7500",
@@ -7661,7 +7659,7 @@
    "why": "Hier schreibst du Engineering-Aufgaben samt Referenzlösung, bewertest von Modellen erzeugten Code und Designentscheidungen und markierst Code, der in Produktion scheitern würde – fachlich das Interessanteste in dieser Liste und ohne jeden Menschenkontakt außer schriftlichem Feedback. Die Seite nennt 70–150 $/h, je Projekt festgelegt, Teilzeit, vollständig remote und nach eigenem Zeitplan; konkrete Stunden pro Woche stehen nicht da, damit passt es zu deinen 10–16 Std./Woche an maximal zwei Tagen. Ehrliche Einschränkungen: die ursprüngliche Ausschreibung Software Developers ist geschlossen, offen ist das dauerhafte Netzwerk Software Engineering Expert, gefordert wird Berufserfahrung mit ausgelieferter Software, und zu zulässigen Ländern sagt die Seite nichts – ob Deutschland geht, musst du bei Mercor erfragen. Abrechnung als Independent Contractor, wöchentlich per Stripe oder Wise, also selbstständig und kein Minijob. Nächster Schritt: Bewerbung mit Lebenslauf und LinkedIn einreichen und das etwa 20-minütige KI-Interview machen; Vermittlung kann Wochen bis Monate dauern.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "backup",
    "id": "b181dda05447",
@@ -7686,7 +7684,7 @@
    "why": "Du bekommst einen festen, wohnortnahen Bezirk in Rauenberg mit den Ortsteilen Malschenberg und Rotenberg und verteilst Anzeigenblätter und Prospekte – du bist allein unterwegs, Kundenkontakt gibt es praktisch keinen. Die Anzeige vom 04.11.2026 nennt flexible Zeiteinteilung am Wochenende auf 520-Euro-Minijob-Basis; Stunden pro Woche sind nicht genannt, aber ein Wochenendbezirk ist genau das, was in deine 10–16 Std./Woche an maximal zwei Tagen passt. PKW oder Fahrrad sind nicht Pflicht, erlauben dir aber zusätzliche angrenzende Bezirke. Ehrliche Einschränkung: die Anzeige schreibt nur faire Bezahlung und nennt keinen Stundenlohn oder Betrag pro Stück – deshalb habe ich sie nicht als verified geführt, frag den Satz vor der Zusage ab. Nächster Schritt: Bewerberformular auf www.azp24.de ausfüllen oder direkt 0621 392 2701 bzw. info@azp24.de nach dem Bezirk Rauenberg und dem Stundensatz fragen.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "backup",
    "id": "7d0cabc4106d",
@@ -7711,7 +7709,7 @@
    "why": "Das ist das gewerbliche Kleinanzeigen-Profil der azp, die laut eigener Seite wöchentlich rund 475.000 Haushalte in der Großregion Rhein-Neckar, Südhessen und Nordbaden beliefert – hier laufen die Bezirksanzeigen ein, oft mehrere pro Tag. Beim Aufruf am 05.11.2026 waren 79 Jobanzeigen online, in deiner Nähe unter anderem Rauenberg (04.11.), Mühlhausen, Hockenheim, Reilingen, Neulußheim, Meckesheim, Zuzenhausen, Bammental und Plankstadt; für Walldorf, Wiesloch, Nußloch, Sandhausen und St. Leon-Rot stand in der sichtbaren Liste nichts Offenes. Die Tätigkeit ist immer dieselbe: fester Bezirk, Zustellung am Wochenende, allein unterwegs, Minijob-Basis – passend zu 10–16 Std./Woche an maximal zwei Tagen. Ehrliche Einschränkung: keine Anzeige nennt einen Betrag, überall steht nur VB und faire Bezahlung, und die Paginierung des Profils liefert beim Abruf immer dieselbe erste Seite. Nächster Schritt: das Profil einmal pro Woche auf einen Walldorf- oder Wiesloch-Bezirk prüfen und parallel bei info@azp24.de nachfragen, ob dort ein Bezirk frei wird.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "backup",
    "id": "992ead5b1236",
@@ -7736,7 +7734,7 @@
    "why": "Rover vermittelt Gassi-Service, Tages- und Hausbetreuung; du legst Preise und Zeiten selbst fest, Kontakt gibt es nur zum Halter, nicht zu Kundschaft. Stunden und Tage bestimmst du komplett selbst, damit passt es immer in deine 10–16 Std. an maximal 2 Tagen. In diesem Lauf habe ich die Rover-Seite für Walldorf geöffnet: sie zeigt Sitterprofile, aber keine offenen Gesuche mit Betrag – die siehst du erst nach der Registrierung. Karlsruhe habe ich aus dem Einsatzgebiet gestrichen, das ist für einen Nebenjob zu weit. Wichtig: Gassigehen bei Privatleuten ist eine selbstständige Tätigkeit und kein Minijob – kläre Gewerbeanmeldung und Haftpflicht, bevor du den ersten festen Termin zusagst. Nächster Schritt: Profil anlegen und im Umkreis Walldorf/Wiesloch/Nußloch auf Gesuche ab 12 €/h bewerben.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "backup",
    "id": "a2852da53262",
@@ -7762,7 +7760,7 @@
    "why": "Hier läuft die eigentliche Bewerbung für GSoC: ein betreutes 12-Wochen-Projekt bei einer Open-Source-Organisation, für dich am sinnvollsten bei OpenAstronomy (Astropy, SunPy). Ich habe die Hauptseite geöffnet – sie nennt für 2027 noch keine Termine und sagt nur 'Organization registration closed'; die offizielle Timeline-Seite, die ich ebenfalls aufgerufen habe, zeigt weiterhin die 2026-Daten (Bewerbungsfenster für Contributor 16.–31. März 2026, 18:00 UTC). Eine Frist für 2027 kann ich deshalb nicht bestätigen, erfahrungsgemäß liegt das Fenster wieder im März. Stunden: GSoC rechnet in Gesamtstunden pro Projektgröße (Small/Medium/Large) und läuft über den Sommer, also in deine Semesterferien – in der Vorlesungszeit wären 10–16 Std./Woche an max. 2 Tagen zu knapp, im Sommer passt es. Nächster Schritt: jetzt schon Issues bei Astropy/SunPy lösen, denn die Orgas wählen fast nur Leute mit vorherigen Merges aus, und ab Januar 2027 die Orgaliste hier beobachten.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "must_apply",
    "id": "ee60d3d11c31",
@@ -7789,7 +7787,7 @@
    "why": "photutils ist das Astropy-Paket für Sternen-/Quelldetektion, Apertur- und PSF-Photometrie – also genau die Werkzeuge, die in Beobachtungs-Papern zitiert werden. Der Issue-Tracker hatte beim Aufruf nur 15 offene Issues, überschaubar und gut einzeln zu bearbeiten (z. B. #2067 '_DAOStarFinderCatalog public machen', #1489 'pill-like aperture', #1445 'Table to IsophoteList'). Ehrliche Einschränkung: es gibt hier kein 'good first issue'-Label, die Labels sind Themen-Tags (psf, aperture, isophote), du musst also selbst einschätzen, was klein genug ist – Doku- und API-Issues sind der leichteste Einstieg. Zeitlich frei einteilbar, du kannst mit 2–4 Std./Woche anfangen, das passt problemlos in 10–16 Std. an max. 2 Tagen. Nächster Schritt: Fork anlegen, Tests lokal laufen lassen und unter #1445 oder #1489 fragen, ob du es übernehmen darfst.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "must_apply",
    "id": "53729a5842c4",
@@ -7816,7 +7814,7 @@
    "why": "Gammapy ist das offizielle Science-Tool für das Cherenkov Telescope Array und wird in vielen Publikationen verwendet – ein Merge hier ist für deinen Lebenslauf viel wert. Beim Aufruf zeigte der Tracker 184 offene Issues, darunter sehr konkrete kleine Aufgaben wie #6839 (Docstring-Hinweis im ExcessMapEstimator klären) oder die Serie zur ASDF-Serialisierung (#6840, #6841, #6842). Ehrliche Einschränkung: auch hier sah ich kein 'good first issue'-Label, nur 'feature-request', 'docs' und 'SAT Req'; die Datenmodelle (DL3, IRF) sind fachlich anspruchsvoller als bei Astropy-Basispaketen, Doku-Issues sind der realistische Start. Die Arbeit ist völlig frei einteilbar und damit mit 10–16 Std./Woche an 2 Tagen vereinbar. Nächster Schritt: Entwickler-Setup nach der Doku aufsetzen und #6839 als ersten kleinen Pull Request anbieten.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "interesting",
    "id": "36fa8b0f31b8",
@@ -7843,7 +7841,7 @@
    "why": "lightkurve ist das Standardpaket, mit dem Lichtkurven von Kepler und TESS geladen, entrauscht und periodenanalysiert werden – fachlich dicht an dem, was du für Astro-Datenanalyse brauchst, und es gibt reichlich Zitationen. Beim Aufruf waren 142 Issues offen; klein und machbar sind vor allem die Doku-Tickets #1496 (FoldedLightCurve.bin() dokumentieren) und #1445 (read_generic_lightcurve dokumentieren) sowie Fehlerbehandlungs-Bugs wie #1579 (flatten(niters=0) wirft UnboundLocalError). Ehrliche Einschränkung: ein 'good first issue'-Label habe ich auf der Seite nicht gesehen, sichtbar war nur 'enhancement', und das Projekt wird aktuell eher langsam gewartet – rechne mit Wartezeit beim Review. Frei einteilbare Stunden, 2–4 Std./Woche genügen für den Start und bleiben weit unter deinen 10–16 Std. an max. 2 Tagen. Nächster Schritt: #1579 reproduzieren, Fix plus Test schreiben und als Pull Request einreichen.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "interesting",
    "id": "bdf76deac606",
@@ -7870,7 +7868,7 @@
    "why": "pyvo ist die Astropy-affiliierte Bibliothek für TAP-, SIA- und SSA-Abfragen an Archive (ESA, MAST, IRSA) – wenn du astroquery schon kennst, ist das die logische Vertiefung und für jede Datenarbeit an norwegischen Instituten direkt nützlich. Beim Aufruf waren 74 Issues offen, darunter gut abgegrenzte Aufgaben wie #593 (Doku: Einheiten für SIA2-Parameter), #704 (Beispiele in der Doku nicht überspringen) und #666 (irreführende Deprecation-Warnungen). Ehrliche Einschränkung: Labels wie 'good first issue', 'effort-low' oder 'package-novice' habe ich auf der Seite nicht gefunden, und einige Issues hängen an externen Services (#629 IRSA-TAP), die du nicht beeinflussen kannst. Zeitaufwand frei wählbar, 2–3 Std./Woche an einem Tag reichen und passen damit klar in 10–16 Std. an max. 2 Tagen. Nächster Schritt: #593 übernehmen – Doku-PRs werden bei pyvo schnell reviewt und sind ein sauberer erster Merge.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "interesting",
    "id": "664599967f1d",
@@ -7898,7 +7896,7 @@
    "why": "Hier bekommst du kein Praktikum, sondern Geld für ein eigenes Open-Source-Projekt: sechs Monate Förderung, laut Seite bis 47.500 € für Einzelpersonen (Teams bis 95.000 €), Schwerpunkte Datensicherheit und Software-Infrastruktur – ein Tool für Astro-/Satellitendaten in Python wäre denkbar. Das aktuelle Bewerbungsfenster (Runde 'class 03') läuft laut Seite vom 1. Oktober bis 30. November 2026, ist also genau jetzt offen. Wichtig für dich: die Seite erlaubt Studierenden ausdrücklich maximal 20 Std./Woche am Projekt während des Semesters (kein Vollzeit-Projekt neben Vollzeit-Studium), die Stunden teilst du selbst ein – das deckt deine 10–16 Std. an max. 2 Tagen ab, du musst sie aber verbindlich planen. Ehrliche Einschränkung: Voraussetzung ist Wohnsitz/Steuerpflicht in Deutschland und Volljährigkeit, abgerechnet wird als Selbstständiger, und die Bewerbung braucht eine ausgearbeitete Projektidee – für Ende November also sportlich. Nächster Schritt: Ideenskizze (Problem, Lösung, 6-Monats-Plan, Stundenschätzung) schreiben und vor dem 30.11.2026 einreichen.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "interesting",
    "id": "cc8a66c2afea",
@@ -7924,7 +7922,7 @@
    "why": "Nordita ist das nordische Institut für Theoretische Physik (gemeinsam von Schweden und den nordischen Ländern getragen) und vergibt Sommerpraktika mit eigenem Betreuer, u. a. in Astrophysik – ein nordischer Forschungskontakt, den du von Walldorf aus knüpfen kannst. Entscheidend: laut Seite ist das Praktikum standardmäßig im Remote-Format organisiert, nur in Ausnahmefällen vor Ort; Dauer 2 bis 4 Monate im Frühjahr/Sommer. Ehrliche Einschränkung: die Seite richtet sich an Masterstudierende, Bachelor-Studierende 'in exceptional cases' – du bräuchtest sehr gute Noten und ein starkes Motivationsschreiben; ein Stipendium oder eine Vergütung nennt die Seite nicht, und die dort genannte Frist (16. Januar 2026) ist abgelaufen, die nächste Runde ist für Januar 2027 zu erwarten, aber nicht bestätigt. Stunden: nicht genannt, als Forschungsprojekt über 2–4 Monate am besten in die Semesterferien gelegt; in der Vorlesungszeit wären 10–16 Std. an 2 Tagen wahrscheinlich zu wenig. Nächster Schritt: die Seite im Dezember 2026 erneut prüfen und Bewerbungsunterlagen (CV, Transcript, Motivationsschreiben, 1–2 Referenzen) vorbereiten.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "interesting",
    "id": "1641c7c46b32",
@@ -7951,7 +7949,7 @@
    "why": "OSIP ist ESAs offener Kanal für neue Weltraumideen: man registriert sich, reicht eine Idee in eine Campaign (enges Thema, kurze Frist) oder einen Channel (breites Thema, offener Zeitraum; der Discovery Channel ist dauerhaft offen) ein, die Community diskutiert und ESA-Experten bewerten. Für dich ist das kein Nebenjob, sondern eine Möglichkeit, ein eigenes Daten-/Software-Konzept sichtbar zu machen und ESA-Kontakte zu bekommen. Ehrliche Einschränkung: die Seite nennt keine konkreten Fristen oder Fördersummen, und wer eine Idee selbst umsetzen will, muss eine juristische Person vertreten, die Geschäfte mit der ESA machen darf – als Bachelor-Student allein geht das nicht, Finanzierung läuft über PhD-/Postdoc-Kofinanzierung mit einer Universität. Das eigentliche Portal (ideas.esa.int) habe ich ebenfalls aufgerufen: es zeigt nur eine Login-Maske und meldet 'unsupported browser', die offenen Campaigns sind also erst nach Registrierung sichtbar. Stunden: komplett frei, ein Ideenpapier kostet dich einige Abende und kollidiert nicht mit 10–16 Std. an max. 2 Tagen. Nächster Schritt: kostenlos auf ideas.esa.int registrieren und die offenen Campaigns durchsehen, bevor du Zeit in ein Konzept steckst.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "backup",
    "id": "97f462831cb9",
@@ -7978,7 +7976,7 @@
    "why": "Über die ESA Academy kommen Studierende an echte Weltraumprojekte: REXUS/BEXUS (Experiment auf Rakete oder Ballon), Fly Your Satellite! (CubeSat), Design Booster und Experimente auf Boden-/Weltraumplattformen – das sind handfeste Projekte, die du später im Master-Antrag in Norwegen vorzeigen kannst. Wichtig: Für Trainingsphasen und Kampagnen wohnst du jeweils einige Tage bis mehrere Wochen vor Ort (ESA Academy Training Centre in Redu, Belgien, bzw. Esrange/Schweden bei REXUS/BEXUS), Reise und Unterkunft werden bei ESA-Academy-Trainings üblicherweise gesponsert – die Seite selbst nennt dazu aber keine Details. Ehrliche Einschränkung: Beim Aufruf war keines der Programme offen – REXUS/BEXUS 'Summer 2026', Design Booster 'May 2026', ESA Academy Experiments 'Q3 2026', Fly Your Satellite! '2027', Rocketry Training 'currently closed'; konkrete Fristen und Zulassungskriterien nennt die Seite nicht, und die Unterseiten mit den Trainingskursen ('Opportunities for university students currently open' und die 2027er Kursseite) lieferten beim Aufruf einen Client-Error, waren also nicht lesbar. Außerdem bewirbt man sich meist als Team über die Hochschule. Stunden: Projektarbeit zusätzlich zum Studium, die Präsenzwochen gehören in die Semesterferien. Nächster Schritt: diese Seite monatlich prüfen und parallel academy.training@esa.int nach dem Terminplan 2027 fragen.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-09",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-05",
    "tier": "backup",
    "id": "ce561ac1fb41",
@@ -8003,7 +8001,7 @@
    "why": "Das ist die Brücke, die im Bestand noch fehlte: ein zweiwöchiger Intensivkurs Norwegisch auf Niveau A1 direkt vor dem Semesterstart in Trondheim, 7,5 ECTS bei 30 Unterrichtsstunden, Montag bis Freitag – die Seite nennt für 2026 den 3.–14. August am Campus Dragvoll mit Prüfung am 20. August. Für dich heißt das: wenn du 2027 ein Austauschsemester an der NTNU machst (Bewerbungsweg steht schon in deinem Bestand), kannst du zwei Wochen vorher mit Sprache und Land starten und bist zum Semesterbeginn schon vernetzt. Ehrliche Einschränkung: der Kurs ist laut Seite 'reserved for international exchange students', du brauchst also zuerst einen Austauschplatz an der NTNU; die Anmeldung läuft über Studentweb und war für 2026 nur vom 16. bis 25. Juni offen (first come, first served) – diese Frist ist abgelaufen, die Termine für 2027 stehen noch nicht auf der Seite, eine Gebühr wird nicht genannt. Anwesenheitspflicht: erste Vorlesung verpflichtend, insgesamt 80 % Präsenz, also zwei Wochen Vollzeit – das geht nur in den Semesterferien, nicht neben 10–16 Std./Woche im Semester. Nächster Schritt: bei deiner Austauschbewerbung an der NTNU direkt nach NORSK0501 fragen und die Seite ab Mai 2027 auf die neuen Anmeldetermine prüfen.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "must_apply",
    "id": "fe8045621d7a",
@@ -8028,7 +8026,7 @@
    "why": "Die UiB bietet internationalen Studierenden ein komplettes Norwegisch-Programm von NOR-INTRO und NOR-U1 (Niveau 1, ohne Vorkenntnisse) über NOR-U2 bis NOR-U4 plus einen Nynorsk-Kurs – das ist der Weg, parallel zum Studium in Bergen wirklich Norwegisch zu lernen, was dir später bei Jobs in Norwegen hilft. Die Anmeldefenster stehen auf der Seite: Niveau 1 im Herbst vom 1. Juli bis 1. August, im Frühjahr vom 15. Dezember bis 5. Januar; ab Niveau 2 Registrierung 10. August bis 1. September bzw. 10. Januar bis 1. Februar, Einstufungstest für Frühjahr 2027 bis 4. Januar. Jahresangaben fehlen bei den meisten dieser Fenster, deshalb trage ich keine Frist ins Datumsfeld ein. Ehrliche Einschränkung: zugelassen sind nur Studierende, die an einem UiB-Studienprogramm aufgenommen sind (Austausch- und reguläre Studierende, auch PhD) – ohne UiB-Zulassung geht es nicht; pro Semester darf man nur einen Kurs nehmen, und Gebühren oder ECTS nennt die Seite nicht. Stunden: ein Semesterkurs mit festen Unterrichtsterminen, in Norwegen also parallel zum Studium, nicht von Walldorf aus machbar. Nächster Schritt: bei einer Austausch- oder Masterbewerbung an der UiB gleich NOR-U1 mit einplanen und das Fenster 1. Juli–1. August im Kalender notieren.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "interesting",
    "id": "c60666516ef9",
@@ -8053,7 +8051,7 @@
    "why": "PROMOS ist die Förderung, die in deinem Bestand noch fehlt: Studienaufenthalte (inklusive Abschluss- und Studienarbeiten an Hochschulen oder Unternehmen), Praktika, Sprach- und Fachkurse sowie Studienreisen von 1 bis 6 Monaten. Im Förderrahmen 2026 (PDF auf dieser Seite verlinkt, ich habe es geöffnet) ist Norwegen in Anlage 2 mit 450 € Teilstipendienrate pro Monat, 325 € einmaliger Mobilitätsrate, 45 €/Tag Aufenthaltspauschale für Studienreisen und bis 1.250 € Studiengebührenzuschuss aufgeführt; Sprachkurse (3 Wochen bis 6 Monate, mind. 25 Wochenstunden) und Fachkurse (max. 6 Wochen) bekommen zusätzlich eine Kursgebührenpauschale von 500 €. Ehrliche Einschränkung: Studienaufenthalte und Praktika in Erasmus+-Programmländern – und dazu gehört Norwegen – werden grundsätzlich nicht über PROMOS gefördert, wenn Erasmus+ möglich ist (Ausnahmen z. B. bei ausgeschöpftem Kontingent); realistisch bleiben für dich der Norwegisch-Sprachkurs, ein Fachkurs/Sommerkurs oder eine Abschlussarbeit. Antrag und Fristen laufen nicht über den DAAD, sondern über das International Office deiner Hochschule; die Ausschreibung für das Förderjahr 2027 wurde laut Seite am 15. Juni 2026 veröffentlicht, deine hochschulinterne Frist musst du dort erfragen. Stunden: betrifft nur Aufenthalte vor Ort in den Semesterferien, deine 10–16 Std./Woche im Semester bleiben unberührt. Nächster Schritt: diese Woche beim Akademischen Auslandsamt nach der PROMOS-Frist und den geförderten Aufenthaltsarten für Norwegen fragen.",
    "person": "oliver",
    "link_code": "403",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "must_apply",
    "id": "64b44187832b",
@@ -8077,7 +8075,7 @@
    "why": "Das ist die offizielle DAAD-Datenbank für Auslandsstipendien, beim Aufruf mit 109 Fördermöglichkeiten und Filtern nach Zielland, Aufenthaltsart, Fach und Programmtitel – damit findest du laufend aktualisiert, was es für Norwegen gibt, statt einzelnen Blogbeiträgen zu glauben. Ich habe das wichtigste Programm für dich direkt geprüft: Die DAAD-Jahresstipendien für Studienaufenthalte im Ausland sind für Bachelor-Studierende ab dem 2. Semester offen, schließen aber Aufenthalte in Erasmus+-Programmländern ausdrücklich aus – Norwegen ist eines, also fällt dieses Programm für dich weg und du bleibst bei Erasmus+ und PROMOS. Ehrliche Einschränkung: die Seite zeigt die Filterwerte nicht im Quelltext, ob die Treffer per JavaScript nachgeladen werden, konnte ich nicht erkennen; konkrete Programme werden auf der Übersicht nicht genannt, du musst die Filter selbst setzen. Stunden: reine Recherche, ein Abend, kein Konflikt mit 10–16 Std./Woche an max. 2 Tagen. Nächster Schritt: Filter 'Zielland = Norwegen' plus 'Aufenthaltsart = Studienaufenthalt/Praktikum/Sprachkurs' setzen und die Treffer mit deinem Erasmus+-Weg vergleichen.",
    "person": "oliver",
    "link_code": "403",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "interesting",
    "id": "f1eadbe10b23",
@@ -8102,7 +8100,7 @@
    "why": "Diese offizielle Übersichtsseite listet die norwegischen Sommerschulen an einem Ort: International Summer School der UiO (vier Wochen, 10 ECTS, inkl. Norwegischkurse), Nord University Summer School in Bodø (einwöchige Kurse, oft 3 ECTS, zu arktischen Themen, Nachhaltigkeit, Natur und Umwelt – laut Seite oft auch für Studierende außerhalb der Partnerhochschulen offen), die European Integration Summer School der Universität Agder und die Bergen Summer Research School. Für dich ist Nord University der interessanteste neue Fund, weil einwöchige Kurse mit Online-Vorbereitung in die Semesterferien passen. Ehrliche Einschränkung: die Seite nennt keine Fristen und keine Jahresangaben, nur dass die Sommerpause von Mitte Juni bis Mitte August läuft; die BSRS habe ich separat geprüft – sie richtet sich laut UiB ausdrücklich an Doktorandinnen und Early-Career-Forschende, Bachelor-Studierende sind dort nicht vorgesehen (Bewerbungsschluss 1. Februar 2027), und Agder ist auf fortgeschrittene Sozialwissenschaftler und Partnerhochschulen zugeschnitten. Eine astrophysik- oder data-science-spezifische norwegische Sommerschule für Bachelor-Studierende habe ich auf dieser Seite nicht gefunden. Stunden: Präsenzkurse von einer bis vier Wochen, also reine Ferienprogramme. Nächster Schritt: direkt bei Nord University nach dem Kursangebot und den Fristen für Sommer 2027 fragen.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "interesting",
    "id": "ad9d8df69424",
@@ -8129,7 +8127,7 @@
    "why": "Das NTNU SmallSat Lab betreibt die HYPSO-CubeSats mit hyperspektralen Kameras und veröffentlicht für 2026/2027 eine konkrete Themenliste: 14 Projektthemen (u. a. Erkennung von GNSS-Jamming aus dem Orbit, Schiffsdetektion an Bord mit der RGB-Kamera von HYPSO-2, dynamische Zielgenerierung für die HYPSO-Satelliten, Energiebudgetierung) und 7 Masterthemen (u. a. hyperspektrales Unmixing mit Simulated Annealing, Multiframe-Fusion in hochdimensionalen Fernerkundungsdaten, automatische Kalibrierung der Point-Spread-Function). Das ist genau deine Kombination aus Python, Datenanalyse und Weltraum – und ein Einstieg in eine Gruppe, in der du später die Masterarbeit schreiben kannst. Ehrliche Einschränkung: die Seite nennt keine Fristen, keine Vergütung und keine Zulassungsvoraussetzungen, und die Themen sind für NTNU-Studierende gedacht – als externer Bachelor-Student kommst du realistisch über den Weg 'Placement Student' oder ein Austauschsemester an der NTNU hinein (beide Wege stehen schon in deinem Bestand); die Masterthemen laufen über Joe Garrett, für die übrigen Themen nennt die Seite nur das Lab als Kontakt. Stunden: ein Projektfach an der NTNU ist Vollzeit-Studienleistung über ein Semester vor Ort, kein Nebenjob neben 10–16 Std./Woche. Nächster Schritt: eine kurze englische Mail an das SmallSat Lab mit CV, GitHub-Link und zwei bis drei Wunschthemen schicken und fragen, ob ein Bachelor-Projekt im Austauschsemester 2027/28 möglich ist.",
    "person": "oliver",
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "last_seen": "2026-11-12",
    "tier": "must_apply",
    "id": "b6cb0ae47dbd",
@@ -8162,7 +8160,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "posted": "2026-10-30"
   },
   {
@@ -8189,7 +8187,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Jobsuche der Bundesagentur – Filter „Praktikum/Trainee/Werkstudent“ Informatik, 35 km um Walldorf",
@@ -8215,7 +8213,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Lagermitarbeiter (w/m/d) – Teilzeit nach Vereinbarung, Stundenmodell frei wählbar",
@@ -8237,7 +8235,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "posted": "2026-11-09"
   },
   {
@@ -8260,7 +8258,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Austauschsemester an der UiT in Tromsø – Nominierungsfristen 15. April und 15. Oktober",
@@ -8286,7 +8284,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12",
+   "link_checked": "2026-11-16",
    "link_final": "https://en.uit.no/education/art?p_document_id=490112"
   },
   {
@@ -8316,7 +8314,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "404",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Student Assistant (m/f/d) for Software Development with focus on QGIS-Plugins",
@@ -8344,7 +8342,7 @@
    "last_seen": "2026-11-12",
    "is_new": false,
    "link_code": "410",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Ferrero-Markenbetreuung im Supermarkt – Minijob, Montag und Donnerstag",
@@ -8364,9 +8362,9 @@
    "tier": "interesting",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-12",
-   "is_new": true,
+   "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Tchibo-Regalbetreuung im Supermarkt – Teilzeit/Aushilfe, flexible Zeiten",
@@ -8386,9 +8384,9 @@
    "tier": "backup",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-12",
-   "is_new": true,
+   "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Helfer (m/w/d) Fluidmanagement – Minijob, 4 bis 5 Std./Woche an einem Tag",
@@ -8411,9 +8409,9 @@
    "tier": "backup",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-12",
-   "is_new": true,
+   "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "Prospekt- und Anzeigenblattzustellung in Wiesloch – Minijob mit eigenem Bezirk",
@@ -8433,9 +8431,9 @@
    "tier": "backup",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-12",
-   "is_new": true,
+   "is_new": false,
    "link_code": "200",
-   "link_checked": "2026-11-12"
+   "link_checked": "2026-11-16"
   },
   {
    "title": "AI & Automation Specialist (m/w/d)",
@@ -9924,6 +9922,250 @@
    "id": "65f4ec4a4b3b",
    "link_code": "200",
    "link_checked": "2026-09-08"
+  },
+  {
+   "id": "e3fbae9ed066",
+   "title": "Summer Intern 2027 – Digital Solutions Engineer (Python, SQL, LLM-APIs)",
+   "employer": "Yinson Production AS",
+   "location": "Oslo Sentrum (~2 Flugstunden ab Frankfurt, kein Homeoffice laut Anzeige)",
+   "region": "Norwegen",
+   "category": "Karriere",
+   "type": "Sommerjob",
+   "status": "verified",
+   "score": 68,
+   "tier": "must_apply",
+   "person": "oliver",
+   "why": "Der stärkste neue Norwegen-Treffer dieses Laufs: Yinson Production baut in Oslo Datenpipelines und KI-Werkzeuge für seine FPSO-Flotte, und du würdest im Sommer 2027 genau das machen – Betriebsdaten mit Python extrahieren und bereinigen, auswerten, kleine interne Apps auf Databricks bzw. Streamlit bauen und an KI-Assistenten für Fehlerursachenanalyse mitarbeiten. Die Anzeige nennt ausdrücklich „Arbeidsspråk: Engelsk\", verlangt also kein Norwegisch, und lässt ausdrücklich Bachelor-Studierende im dritten oder vierten Studienjahr zu – das passt auf dich, Python und SQL sowieso, Databricks ist nur ein Plus. Stunden und Tage: Vollzeit („Heltid\") über den Sommer, also ein reiner Semesterferien-Job und damit kein Konflikt mit deinen 10–16 h an zwei Tagen in der Vorlesungszeit. Ehrliche Einschränkung: eine feste Frist gibt es nicht („Snarest\", laufende Sichtung), kein Homeoffice und kein Lohn genannt – wer zu spät kommt, kommt zu spät, und Öl/Gas-Offshore ist thematisch weit von Astrophysik weg, dafür aber nah an Python, Daten und KI. Nächster Schritt: diese Woche CV plus kurzes englisches Anschreiben an Khagan Azizov (khagan.azizov@yinson.com) und gleich fragen, ob sich das Praktikum über Erasmus+ als gefördertes Auslandspraktikum laufen lässt.",
+   "pay": "kein Betrag in der Anzeige",
+   "skills": [
+    "Python",
+    "SQL",
+    "Datenanalyse",
+    "LLM-APIs",
+    "Statistik"
+   ],
+   "url": "https://www.finn.no/job/ad/480682850",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "is_new": true,
+   "link_code": "200",
+   "link_checked": "2026-11-16",
+   "posted": "2026-11-10"
+  },
+  {
+   "id": "155de4a2526c",
+   "title": "Werkstudent (w/m/d) AI Automation – Computer Vision und Robotik",
+   "employer": "Siemens AG, Digital Industries",
+   "location": "Karlsruhe-Oststadt (~60 min Bahn ab Wiesloch-Walldorf mit Umstieg / ~45 min Auto)",
+   "region": "Deutschland",
+   "category": "Karriere",
+   "type": "Werkstudent",
+   "status": "verified",
+   "score": 50,
+   "tier": "interesting",
+   "person": "oliver",
+   "why": "Heute veröffentlicht: Siemens sucht in Karlsruhe eine Werkstudentin oder einen Werkstudenten für KI-Automatisierung – du validierst, bereinigst und labelst Computer-Vision-Datensätze, testest die hauseigenen AI-Automatisierungstools systematisch, hilfst bei Frontend- und Backend-Verbesserungen und bekommst dabei praktische Einblicke in MLOps, Laborinfrastruktur und Hardware-Deployment. Gefordert sind Informatik, Robotik oder Elektrotechnik plus idealerweise Python oder C++ und Deutsch und Englisch ab B2 – das deckst du ab, und Datenvalidierung und Labeling sind genau die Arbeit, die du später in der Forschung ständig brauchst. Stunden und Tage: die Anzeige nennt „max. 20 Stunden/Woche\" als Obergrenze, nicht als Mindestmaß, Tage sind nicht festgelegt – damit lässt sich die Stelle auf 10–16 h an zwei Tagen herunterverhandeln, aber kläre das im Erstgespräch ausdrücklich. Ehrliche Einschränkung: der Weg ist lang (rund eine Stunde Bahn pro Richtung, Präsenz im Labor ist bei Hardware-Setups schwer vermeidbar) und Norwegen-Bezug hat die Stelle null; Beginn ist ab 17.11.2026, also sofort. Nächster Schritt: über das Siemens-Bewerbungsportal bewerben und im Anschreiben schreiben, dass du zwei zusammenhängende Tage pro Woche anbieten kannst.",
+   "pay": "kein Betrag in der Anzeige",
+   "skills": [
+    "Python",
+    "C++",
+    "Computer Vision",
+    "Machine Learning",
+    "Testing"
+   ],
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1654131-1-S",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "is_new": true,
+   "link_code": "200",
+   "link_checked": "2026-11-16",
+   "posted": "2026-11-16"
+  },
+  {
+   "id": "16737a824158",
+   "title": "Warenverräumer (m/w/d) in Walldorf – Minijob, 13,90 €/h",
+   "employer": "SIG Sales GmbH & Co. KG",
+   "location": "Walldorf (~0–10 min zu Fuß oder Bus – Arbeitsort am Wohnort / ~5 min Auto)",
+   "region": "Deutschland",
+   "category": "Ferienjob",
+   "type": "Nebenjob",
+   "status": "verified",
+   "score": 48,
+   "tier": "interesting",
+   "person": "oliver",
+   "why": "Der kürzeste Weg, den dieser Lauf hergibt: Die Arbeit findet in einem Markt in Walldorf selbst statt. Du räumst eigenständig die angelieferte Ware aus dem Lager in die Regale und dokumentierst die erledigte Arbeit anschließend per App auf dem Smartphone – kein Kassendienst, kein Verkaufsgespräch, Kundenkontakt also allenfalls zufällig und gering. Festanstellung auf Minijob-Basis bei SIG Sales, Anzeige vom 13.11.2026, Stundenlohn ausdrücklich 13,90 €, Einarbeitung inklusive. Stunden und Tage: die Anzeige nennt keine Stundenzahl, sondern nur „flexible Arbeitszeiten\"; ein Minijob liegt rechnerisch bei rund 8–10 h pro Woche, das passt also bequem in 10–16 h an höchstens zwei Tagen – frag beim Erstkontakt nach, ob du zwei feste Vormittage bekommen kannst. Ehrliche Einschränkung: der Lohn ist exakt Mindestlohn und fachlich bringt dich das keinen Schritt weiter, und derselbe Arbeitgeber schreibt dieselbe Stelle parallel für St. Leon-Rot und Wiesloch aus. Nächster Schritt: direkt über den Bewerben-Button oder über sigsales1.career.softgarden.de mit kurzem Lebenslauf melden.",
+   "pay": "13,90 €/h (aktueller gesetzlicher Mindestlohn 2026; ab 01.01.2027 steigt er auf 14,60 €)",
+   "skills": [],
+   "url": "https://www.kleinanzeigen.de/s-anzeige/warenverraeumer-m-w-d-in-walldorf-gesucht/3569834584-107-8260",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "is_new": true,
+   "link_code": "200",
+   "link_checked": "2026-11-16"
+  },
+  {
+   "id": "810147c94685",
+   "title": "Zusteller (m/w/d) für Zeitungen & Prospekte – Bezirk St. Leon-Rot",
+   "employer": "azp Agentur für Zeitungs- und Prospektzustellung GmbH (HAAS Mediengruppe)",
+   "location": "St. Leon-Rot (~20 min Bus / ~10 min Auto ab Walldorf)",
+   "region": "Deutschland",
+   "category": "Ferienjob",
+   "type": "Nebenjob",
+   "status": "verified",
+   "score": 44,
+   "tier": "interesting",
+   "person": "oliver",
+   "why": "Zustellbezirk im direkten Nachbarort: Du trägst am Wochenende Anzeigenblätter und Prospekte in einem festen Bezirk in St. Leon und Rot aus und kontrollierst, dass alle Haushalte beliefert sind. Du bist dabei allein unterwegs, Kundenkontakt gleich null, Zustellwagen und Taschen werden gestellt und die Ware wird dir nach Hause oder an eine Abladestelle geliefert. Stunden und Tage: die Anzeige nennt keine Stundenzahl, aber ausdrücklich „flexible Zeiteinteilung am Wochenende\" und 603-€-Minijob – in der Praxis ein Einsatztag pro Woche, damit klar innerhalb deiner 10–16 h an maximal zwei Tagen, und Vorlesungen stören nicht. Ehrliche Einschränkung: ohne Stundenlohn in der Anzeige weißt du nicht, was am Ende pro Stunde herauskommt, bei Prospektzustellung ist das erfahrungsgemäß der Knackpunkt – frag nach Bezirksgröße und Stückzahl, bevor du zusagst. Nächster Schritt: Bewerberformular auf azp24.de ausfüllen und St. Leon-Rot als Wunschbezirk nennen.",
+   "pay": "Minijob auf 603-€-Basis, „faire Bezahlung\" – kein Stundenlohn in der Anzeige",
+   "skills": [],
+   "url": "https://www.kleinanzeigen.de/s-anzeige/zusteller-m-w-d-fuer-zeitungen-prospekte-in-st-leon-rot/3304865668-107-8251",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "is_new": true,
+   "link_code": "200",
+   "link_checked": "2026-11-16"
+  },
+  {
+   "id": "6b0233410b31",
+   "title": "Zusteller (m/w/d) für Zeitungen & Prospekte – Bezirk Reilingen",
+   "employer": "azp Agentur für Zeitungs- und Prospektzustellung GmbH (HAAS Mediengruppe)",
+   "location": "Reilingen (~30 min Bus mit Umstieg / ~12 min Auto ab Walldorf)",
+   "region": "Deutschland",
+   "category": "Ferienjob",
+   "type": "Nebenjob",
+   "status": "verified",
+   "score": 42,
+   "tier": "interesting",
+   "person": "oliver",
+   "why": "Zweiter Zustellbezirk in Laufnähe, rund 5 km von Walldorf: wöchentliche Zustellung von Anzeigenblättern und Prospekten in einem festen Bezirk in Reilingen, Kontrolle der Haushalte, Arbeitsmittel werden gestellt. Alleinarbeit an der frischen Luft, kein Kundenkontakt – genau das Profil, das du suchst. Stunden und Tage: keine Stundenzahl genannt, aber „flexible Zeiteinteilung am Wochenende\" und 520-€-Minijob, praktisch also ein Einsatztag, damit gut vereinbar mit 10–16 h an höchstens zwei Tagen. Ehrliche Einschränkung: mit dem ÖPNV ist Reilingen am Wochenende unbequem erreichbar, ohne Auto oder Fahrrad wird das zäh, und auch hier fehlt der Stundenlohn. Nächster Schritt: über azp24.de/bewerberformular bewerben und fragen, ob St. Leon-Rot und Reilingen zusammen als Doppelbezirk möglich sind – zwei Bezirke an einem Tag bringen mehr Geld pro Fahrt.",
+   "pay": "Minijob auf 520-€-Basis, „faire Bezahlung\" – kein Stundenlohn in der Anzeige",
+   "skills": [],
+   "url": "https://www.kleinanzeigen.de/s-anzeige/zusteller-m-w-d-fuer-zeitungen-prospekte-in-reilingen/3266930789-107-8104",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "is_new": true,
+   "link_code": "200",
+   "link_checked": "2026-11-16"
+  },
+  {
+   "id": "4edd8dc4d91e",
+   "title": "Aushilfe / Minijob Warenverräumung (m/w/d), Job-ID 983559",
+   "employer": "REWE Group (REWE Markt GmbH)",
+   "location": "Heidelberg-Wieblingen, 69126 (~30 min Bahn mit Umstieg / ~15 min Auto ab Walldorf)",
+   "region": "Deutschland",
+   "category": "Ferienjob",
+   "type": "Nebenjob",
+   "status": "verified",
+   "score": 38,
+   "tier": "backup",
+   "person": "oliver",
+   "why": "Minijob in der Warenverräumung eines REWE-Markts in Heidelberg, Anzeige von heute (16.11.2026): Ware aus dem Lager ins Regal bringen und Regale nachfüllen. Kundenkontakt ist gering, du arbeitest an der Ware und nicht an der Kasse. Pluspunkte sind ein unbefristeter Vertrag, ausdrücklich „flexible Einsatzplanung\", Urlaubs- und Weihnachtsgeld sowie ein rabattiertes Deutschlandticket, das dir die Fahrt billiger macht. Stunden und Tage: die Anzeige nennt weder Stundenzahl noch Arbeitstage, nur „Minijob/Geringfügig\" – rechnerisch also rund 8–10 h pro Woche, was in 10–16 h an zwei Tagen passt, aber du musst die Tage selbst aushandeln. Ehrliche Einschränkung: kein Stundenlohn genannt, Einzelhandel-Schichten liegen oft in der Ladenöffnungszeit und damit mitten in der Vorlesungszeit, und der Weg ist deutlich länger als bei den Walldorfer Angeboten. Nächster Schritt: über den Bewerben-Button bewerben und direkt zwei feste Vormittage vorschlagen.",
+   "pay": "kein Betrag in der Anzeige („attraktive Vergütung\", Urlaubs- und Weihnachtsgeld)",
+   "skills": [],
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-983559-rewe-aushilfe-minijob-warenverraeumung-m-w-d-/3543103379-107-9177",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "is_new": true,
+   "link_code": "200",
+   "link_checked": "2026-11-16"
+  },
+  {
+   "id": "b629e7a40375",
+   "title": "Warenverräumer (w/m/d), 6 Std./Woche – Minijob von 6 bis 9 Uhr",
+   "employer": "dm-drogerie markt GmbH + Co. KG, Filiale Meckesheim",
+   "location": "Meckesheim (~50 min ÖPNV mit Umstieg in Heidelberg / ~20 min Auto ab Walldorf)",
+   "region": "Deutschland",
+   "category": "Ferienjob",
+   "type": "Nebenjob",
+   "status": "verified",
+   "score": 36,
+   "tier": "backup",
+   "person": "oliver",
+   "why": "Ersatz für die drei dm-Minijobs, die in diesem Lauf offline gegangen sind: In Meckesheim sucht dm eine Warenverräumung mit 6 Stunden pro Woche, Einsatzzeit zwischen 6 und 9 Uhr morgens von Montag bis Samstag, in Absprache mit dem Markt. Du platzierst angelieferte Ware im Regal und hältst die Regale komplett – vor Ladenöffnung, also praktisch ohne Kundenkontakt. Stunden und Tage: 6 h pro Woche, das sind zwei Frühschichten à 3 Stunden; die Tage wählst du mit dem Markt aus, damit passt es sauber in 10–16 h an höchstens zwei Tagen und stört keine Vorlesung. Ehrliche Einschränkung: sechs Stunden bringen wenig Geld, der Stundenlohn steht nicht in der Anzeige, und mit dem ÖPNV ist Meckesheim um 6 Uhr morgens kaum zu schaffen – ohne Auto fällt die Stelle praktisch weg. Nächster Schritt: über die dm-Jobseite bewerben und nach dem tatsächlichen Stundenlohn und möglichen Zusatzstunden in den Semesterferien fragen.",
+   "pay": "„übertariflich\" laut Anzeige, kein Betrag genannt",
+   "skills": [],
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-273582101126-S",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "is_new": true,
+   "link_code": "200",
+   "link_checked": "2026-11-16",
+   "posted": "2026-11-10"
+  },
+  {
+   "id": "aa887f160223",
+   "title": "Astronomisches Praktikum am Königstuhl – Anmeldung für den Block 15. bis 26. Februar 2027",
+   "employer": "Landessternwarte Königstuhl / Zentrum für Astronomie der Universität Heidelberg (ZAH)",
+   "location": "Heidelberg-Königstuhl (~55 min ÖPNV mit Bahn plus Bus 30 / ~30 min Auto ab Walldorf)",
+   "region": "Deutschland",
+   "category": "Karriere",
+   "type": "Praktikum",
+   "status": "verified",
+   "score": 50,
+   "tier": "interesting",
+   "person": "oliver",
+   "why": "Neu gefunden und terminlich perfekt: Die Landessternwarte nimmt gerade Anmeldungen für ihr astronomisches Praktikum im Block 15. bis 26. Februar 2027 an, und das Formular listet Bachelor-Studierende ausdrücklich als zugelassene Gruppe, mit Wahl zwischen erster und zweiter Woche. Inhaltlich geht es um eigene Beobachtungen am Königstuhl samt Aufgabenskript (Task1.pdf) und einer Beobachtungsliste – genau die praktische Erfahrung, die in einer Master-Bewerbung in Norwegen schwer wiegt, weil die meisten Bewerber nur Vorlesungen und Simulationen vorweisen können. Stunden und Tage: zwei Wochen Block mitten in den Semesterferien, damit kein Konflikt mit deinen 10–16 h an zwei Tagen in der Vorlesungszeit, und beobachtet wird naturgemäß nachts. Ehrliche Einschränkung: Das ist Lehre und kein Job, es gibt also kein Geld, und die Anmeldung verlangt ausdrücklich eine Universitäts-E-Mail-Adresse (Gmail und GMX werden abgewiesen) – ob Studierende anderer Hochschulen teilnehmen dürfen, steht nicht auf der Seite. Nächster Schritt: kurze Mail an webmaster@lsw.uni-heidelberg.de mit der Frage, ob du als externer Bachelor-Student mitmachen kannst, und bei Ja sofort für eine der beiden Wochen anmelden.",
+   "pay": "unbezahlt – Praktikum im Rahmen der Lehre",
+   "skills": [
+    "Beobachtungstechnik",
+    "Datenreduktion",
+    "Python"
+   ],
+   "url": "https://www.lsw.uni-heidelberg.de/praktikum/register.php",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "is_new": true,
+   "link_code": "200",
+   "link_checked": "2026-11-16"
+  },
+  {
+   "id": "54284a7dbd1c",
+   "title": "Tutor (m/w/d) für Astronomie-Übungsgruppen – Anmeldung über das ZAH, Bachelor zugelassen",
+   "employer": "Zentrum für Astronomie der Universität Heidelberg (ZAH)",
+   "location": "Heidelberg (Campus Neuenheimer Feld / Königstuhl, ~30 min ÖPNV / ~20 min Auto ab Walldorf)",
+   "region": "Deutschland",
+   "category": "Karriere",
+   "type": "HiWi",
+   "status": "program",
+   "score": 46,
+   "tier": "interesting",
+   "person": "oliver",
+   "why": "Das ist der direkteste bezahlte Astronomie-Einstieg in Heidelberg, den ich finden konnte: Über dieses Formular meldest du dich als Tutor für Übungsgruppen an, und das ZAH führt für das Wintersemester 26/27 unter anderem „Introduction to Astronomy & Astrophysics I\", Kosmologie, „Fundamentals of Simulation Methods\" und einen Blockkurs „Introduction to GPU Accelerated Computing\" – Simulationsmethoden und GPU-Computing liegen genau auf deiner Linie aus Python, C++ und Linux. Bachelor-Studierende sind im Formular ausdrücklich als Status wählbar, und du gibst an, ob du auf Deutsch oder Englisch unterrichten kannst. Stunden und Tage: die Tabelle nennt nur Deputate beziehungsweise SWS, keine Wochenstunden – eine Übungsgruppe entspricht erfahrungsgemäß rund 4 bis 6 Stunden pro Woche inklusive Korrektur und liegt an einem Termin, passt also gut in 10–16 h an zwei Tagen; frag die genauen Stunden vor der Zusage ab. Ehrliche Einschränkung: Tutor heißt unterrichten vor einer Gruppe, also deutlich mehr Menschenkontakt als dir bei Nebenjobs lieb ist, die Seite nennt weder Bezahlung noch Anmeldefrist, und Übungsgruppen werden normalerweise an die eigenen Studierenden vergeben – für das Sommersemester 2027 musst du die Kurswahl erst noch öffnen. Nächster Schritt: über das ZAH-Kontaktformular fragen, ob du als Student einer anderen Hochschule eine Übungsgruppe übernehmen kannst und wann die Anmeldung für das Sommersemester 2027 freigeschaltet wird.",
+   "pay": "kein Betrag auf der Seite genannt – HiWi-Vertrag nach Deputaten bzw. SWS",
+   "skills": [
+    "Astrophysik",
+    "Kosmologie",
+    "Simulationsmethoden",
+    "Englisch"
+   ],
+   "url": "https://www.zah.uni-heidelberg.de/zah-internal-pages/tutorial-teaching/tutorial-enrolment",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "is_new": true,
+   "link_code": "200",
+   "link_checked": "2026-11-16"
+  },
+  {
+   "id": "95ec11746897",
+   "title": "Jobregister der Astronomischen Gesellschaft – zentrale Liste astronomischer Stellen im deutschsprachigen Raum",
+   "employer": "Astronomische Gesellschaft (AG) – Jobregister",
+   "location": "deutschlandweit, Einzelstellen prüfen (für dich nur Heidelberg, Mannheim, KIT und Darmstadt im Pendelradius)",
+   "region": "Deutschland",
+   "category": "Karriere",
+   "type": "Praktikum",
+   "status": "source",
+   "score": 34,
+   "tier": "backup",
+   "person": "oliver",
+   "why": "Neue Dauerquelle, die in der Liste noch fehlte: Im Jobregister der Astronomischen Gesellschaft landen praktisch alle astronomischen Ausschreibungen aus Deutschland, Österreich und der Schweiz, chronologisch und mit Frist. Am 16.11.2026 durchgesehen: aktuell dominieren Postdoc- und Doktorandenstellen (MPA Garching, ARI Heidelberg bis 10.01.2027, ISTA bis 08.01.2027) sowie zwei Professuren am AIP – für Bachelor war nur ein Undergraduate-Research-Internship des Exzellenzclusters DYNAVERSE für Sommer 2027 ausgeschrieben, dessen Frist am 15.11.2026 bereits abgelaufen ist und das in Köln und damit außerhalb deines Pendelradius liegt. Für dich ist die Seite deshalb kein Jobbrett, sondern ein Frühwarnsystem: Wenn das ARI, die Landessternwarte oder das MPIA Personal aufbauen, tauchen hier zuerst die Gruppen auf, bei denen sich eine Initiativbewerbung für HiWi oder Bachelorarbeit lohnt. Stunden und Tage: entfällt, das ist eine Quelle. Nächster Schritt: alle zwei Wochen öffnen und jede neue Heidelberger Ausschreibung als Anlass für eine kurze Mail an die ausschreibende Gruppe nehmen.",
+   "pay": "je Ausschreibung unterschiedlich",
+   "skills": [],
+   "url": "https://www.astronomische-gesellschaft.de/de/aktivitaeten/Jobregister",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "is_new": true,
+   "link_code": "200",
+   "link_checked": "2026-11-16"
   }
  ]
 }
